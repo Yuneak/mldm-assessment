@@ -1,0 +1,48 @@
+{
+  "source_url": "https://archive.ics.uci.edu/dataset/468/online+shoppers+purchasing+intention+dataset",
+  "download_url": "https://archive.ics.uci.edu/static/public/468/online+shoppers+purchasing+intention+dataset.zip",
+  "source_sha256": "b3055ee355f59134d851d32641183cb4a8b45def7124d2f50442a042f358e0d9",
+  "source_rows": 12330,
+  "main_features": [
+    "Administrative",
+    "Administrative_Duration",
+    "Informational",
+    "Informational_Duration",
+    "ProductRelated",
+    "ProductRelated_Duration",
+    "BounceRates",
+    "ExitRates",
+    "SpecialDay",
+    "Month",
+    "OperatingSystems",
+    "Browser",
+    "Region",
+    "TrafficType",
+    "VisitorType",
+    "Weekend"
+  ],
+  "excluded_feature": "PageValues",
+  "preferred_from_training_cv": "RandomForest",
+  "thresholds_from_validation": {
+    "LogisticRegression": 0.21000000000000002,
+    "RandomForest": 0.5900000000000001
+  },
+  "seed": 42,
+  "best_parameters": {
+    "LogisticRegression": {
+      "model__C": 0.1,
+      "model__class_weight": null
+    },
+    "RandomForest": {
+      "model__class_weight": "balanced",
+      "model__max_depth": null,
+      "model__min_samples_leaf": 8
+    }
+  },
+  "split_method": "Five stratified group folds: 3 training, 1 validation, 1 test",
+  "group_definition": "Identical values of the 16 main predictors",
+  "python": "3.13.7",
+  "pandas": "3.1.1",
+  "sklearn": "1.9.1",
+  "executed_at_utc": "2026-11-16T15:41:55.219432+00:00"
+}

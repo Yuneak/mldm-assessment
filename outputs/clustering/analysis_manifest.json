@@ -1,0 +1,29 @@
+{
+  "source_url": "https://www.kaggle.com/datasets/imakash3011/customer-personality-analysis",
+  "source_sha256": "cd0affa36b1b981e80ba0e27767e9b3ab723f7a3dba948f722af81abc6b990ea",
+  "rows": 2240,
+  "features": [
+    "TotalSpend",
+    "TotalPurchases",
+    "Recency",
+    "NumWebVisitsMonth",
+    "WebShare",
+    "CatalogShare"
+  ],
+  "log_features": [
+    "TotalSpend",
+    "TotalPurchases",
+    "NumWebVisitsMonth"
+  ],
+  "seed": 42,
+  "selected_k": {
+    "KMeans": 2,
+    "Ward": 2
+  },
+  "preferred_by_silhouette": "KMeans",
+  "cross_method_ari": 0.6018271269222263,
+  "python": "3.13.7",
+  "pandas": "3.1.1",
+  "sklearn": "1.9.1",
+  "executed_at_utc": "2026-11-15T19:55:22.022409+00:00"
+}

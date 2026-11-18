@@ -1,0 +1,5 @@
+method,variant,validation_AP,validation_ROC_AUC
+LogisticRegression,Main: without PageValues,0.3499760330562071,0.7553021776487022
+LogisticRegression,Sensitivity: with PageValues,0.704077561297378,0.9161600225100743
+RandomForest,Main: without PageValues,0.3666483831203221,0.7863804001567666
+RandomForest,Sensitivity: with PageValues,0.7186207602851703,0.927894906090784

@@ -1,0 +1,30 @@
+{
+  "source_url": "https://archive.ics.uci.edu/dataset/331/sentiment+labelled+sentences",
+  "download_url": "https://archive.ics.uci.edu/static/public/331/sentiment+labelled+sentences.zip",
+  "source_file_sha256": {
+    "amazon_cells_labelled.txt": "47003fc0a0d4840b00e96e715b6189bad09e7443a3da41c4cbe12ffc79f86ae3",
+    "imdb_labelled.txt": "aef2e49e3da25714d61175e3a6e68eeef74a20a2f914318dc3be9947ea86512d",
+    "yelp_labelled.txt": "c76468b7b5c6e56a0804d728345c5f84aa2142ddb214420f61cc9cfd4c00d2ea"
+  },
+  "source_records": 3000,
+  "training_records": 2400,
+  "test_records": 600,
+  "seed": 42,
+  "selected_parameters": {
+    "model__C": 10,
+    "tfidf__min_df": 2,
+    "tfidf__ngram_range": [
+      1,
+      2
+    ]
+  },
+  "threshold": 0.5,
+  "split": "Group-aware 80/20 split, stratified by domain and label",
+  "group": "Exact cleaned sentence",
+  "python": "3.13.7",
+  "pandas": "3.1.1",
+  "sklearn": "1.9.1",
+  "executed_at_utc": "2026-11-17T13:16:45.347915+00:00",
+  "test_macro_f1": 0.8049734547202259,
+  "test_accuracy": 0.805
+}

@@ -1,0 +1,16 @@
+method,check,seed,ARI
+KMeans,initialisation,7,1.0
+KMeans,initialisation,19,1.0
+KMeans,initialisation,42,1.0
+KMeans,initialisation,73,1.0
+KMeans,initialisation,101,1.0
+KMeans,80% subsample,7,0.9888642071198578
+KMeans,80% subsample,19,0.9933110446440718
+KMeans,80% subsample,42,0.9558306262337903
+KMeans,80% subsample,73,1.0
+KMeans,80% subsample,101,0.9933110382704851
+Ward,80% subsample,7,0.7326339494469806
+Ward,80% subsample,19,0.7673135168639681
+Ward,80% subsample,42,0.947097736546433
+Ward,80% subsample,73,0.6109260051256532
+Ward,80% subsample,101,0.6763994281040328

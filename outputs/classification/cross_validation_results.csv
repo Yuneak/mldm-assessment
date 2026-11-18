@@ -1,0 +1,15 @@
+method,params,mean_test_score,std_test_score,mean_train_score,rank_test_score
+LogisticRegression,"{'model__C': 0.1, 'model__class_weight': None}",0.33176956401464747,0.015986925909167643,0.3591234469419658,1
+LogisticRegression,"{'model__C': 0.1, 'model__class_weight': 'balanced'}",0.3273356376621219,0.014796525368780785,0.3483672969464573,2
+LogisticRegression,"{'model__C': 1, 'model__class_weight': None}",0.32678395817561845,0.014121368985751588,0.36149818020183283,3
+LogisticRegression,"{'model__C': 1, 'model__class_weight': 'balanced'}",0.32304454065336524,0.013905201557293,0.3487333875341921,5
+LogisticRegression,"{'model__C': 10, 'model__class_weight': None}",0.323623565763854,0.013451929179490167,0.3636660523591067,4
+LogisticRegression,"{'model__C': 10, 'model__class_weight': 'balanced'}",0.32054520758289784,0.013249848310396111,0.35010502729840703,6
+RandomForest,"{'model__class_weight': None, 'model__max_depth': 8, 'model__min_samples_leaf': 2}",0.3743953261918329,0.02500744637471849,0.6546762077200378,4
+RandomForest,"{'model__class_weight': None, 'model__max_depth': 8, 'model__min_samples_leaf': 8}",0.37199209947434175,0.02555445515022767,0.5531439129950687,7
+RandomForest,"{'model__class_weight': None, 'model__max_depth': None, 'model__min_samples_leaf': 2}",0.3727554914075482,0.019760421719174307,0.9917094881405961,6
+RandomForest,"{'model__class_weight': None, 'model__max_depth': None, 'model__min_samples_leaf': 8}",0.3775493589272501,0.02659521249484446,0.6916014952566639,3
+RandomForest,"{'model__class_weight': 'balanced', 'model__max_depth': 8, 'model__min_samples_leaf': 2}",0.3732973489290154,0.027070111715475177,0.6159099953600901,5
+RandomForest,"{'model__class_weight': 'balanced', 'model__max_depth': 8, 'model__min_samples_leaf': 8}",0.37174227478948657,0.024531422015576804,0.541189927175782,8
+RandomForest,"{'model__class_weight': 'balanced', 'model__max_depth': None, 'model__min_samples_leaf': 2}",0.37793636217814325,0.022484748849703907,0.9975617511935221,2
+RandomForest,"{'model__class_weight': 'balanced', 'model__max_depth': None, 'model__min_samples_leaf': 8}",0.38453128503671774,0.029284624493542778,0.7107150593326809,1

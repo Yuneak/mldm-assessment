@@ -1,0 +1,5 @@
+domain,Amazon,Amazon,IMDb,IMDb,Yelp,Yelp
+sentiment,0,1,0,1,0,1
+row_0,,,,,,
+test,100,100,100,100,100,100
+training,400,400,400,400,400,400

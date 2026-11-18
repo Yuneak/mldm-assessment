@@ -1,0 +1,7 @@
+method,variant,rows,ARI
+KMeans,Without web visits,2240,0.6863873485027343
+KMeans,Without log transformation,2240,0.734569616744717
+KMeans,Unique observed profiles,2058,1.0
+Ward,Without web visits,2240,0.8754528945107914
+Ward,Without log transformation,2240,0.43605285106746744
+Ward,Unique observed profiles,2058,0.7412333429157801

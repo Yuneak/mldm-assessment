@@ -1,0 +1,601 @@
+domain,source_record,text,clean_text,sentiment,positive_score,prediction,score_distance_from_half
+Amazon,3,Great for the jawbone.,great for the jawbone.,1,0.9850949675801937,1,0.48509496758019366
+Amazon,10,What a waste of money and time!.,what a waste of money and time!.,0,0.09961737073628896,0,0.40038262926371104
+Amazon,15,"The design is very odd, as the ear ""clip"" is not very comfortable at all.","the design is very odd, as the ear ""clip"" is not very comfortable at all.",0,0.09184039945738792,0,0.4081596005426121
+Amazon,17,I advise EVERYONE DO NOT BE FOOLED!,i advise everyone do not be fooled!,0,0.021296309250537795,0,0.47870369074946223
+Amazon,26,Great Pocket PC / phone combination.,great pocket pc / phone combination.,1,0.9771888584796312,1,0.4771888584796312
+Amazon,28,I didn't think that the instructions provided were helpful to me.,i did not think that the instructions provided were helpful to me.,0,0.08978721647805586,0,0.4102127835219441
+Amazon,30,Doesn't hold charge.,does not hold charge.,0,0.033371092423732554,0,0.46662890757626746
+Amazon,36,You need at least 3 mins to get to your phone book from the time you first turn on the phone.Battery life is short.,you need at least 3 mins to get to your phone book from the time you first turn on the phone.battery life is short.,0,0.47646055473849336,0,0.023539445261506642
+Amazon,39,The case is great and works fine with the 680.,the case is great and works fine with the 680.,1,0.9928479745013268,1,0.4928479745013268
+Amazon,40,worthless product.,worthless product.,0,0.42583650203877516,0,0.07416349796122484
+Amazon,52,good protection and does not make phone too bulky.,good protection and does not make phone too bulky.,1,0.29917096464241266,0,0.20082903535758734
+Amazon,57,VERY DISAPPOINTED.,very disappointed.,0,0.03915397794468995,0,0.46084602205531006
+Amazon,61,Essentially you can forget Microsoft's tech support.,essentially you can forget microsoft's tech support.,0,0.8569074827014265,1,0.35690748270142647
+Amazon,63,These headphones were a great find - and I think they are perhaps the best purchase I've made in the last several years - seriously.,these headphones were a great find - and i think they are perhaps the best purchase i've made in the last several years - seriously.,1,0.9144258466639361,1,0.4144258466639361
+Amazon,68,It feels more comfortable than most headsets because I wear glasses and that gets in the way sometimes.,it feels more comfortable than most headsets because i wear glasses and that gets in the way sometimes.,1,0.732727911311849,1,0.232727911311849
+Amazon,70,This device is great in several situations:1.),this device is great in several situations:1.),1,0.9428126368264557,1,0.44281263682645566
+Amazon,71,Mic Doesn't work.,mic does not work.,0,0.018658496666008217,0,0.4813415033339918
+Amazon,72,"Even in my BMW 3 series which is fairly quiet, I have trouble hearing what the other person is saying.","even in my bmw 3 series which is fairly quiet, i have trouble hearing what the other person is saying.",0,0.19725345343104908,0,0.30274654656895095
+Amazon,79,"I love this phone , It is very handy and has a lot of features .","i love this phone , it is very handy and has a lot of features .",1,0.9315929379417753,1,0.43159293794177533
+Amazon,82,Not a good bargain.,not a good bargain.,0,0.2383846230610168,0,0.2616153769389832
+Amazon,87,This phone works great.,this phone works great.,1,0.9968651199496814,1,0.4968651199496814
+Amazon,97,If you plan to use this in a car forget about it.,if you plan to use this in a car forget about it.,0,0.8271683816674623,1,0.3271683816674623
+Amazon,99,Best I've found so far .... I've tried 2 other bluetooths and this one has the best quality (for both me and the listener) as well as ease of using.,best i've found so far .... i've tried 2 other bluetooths and this one has the best quality (for both me and the listener) as well as ease of using.,1,0.9884973230083846,1,0.48849732300838455
+Amazon,103,Definitely a bargain.,definitely a bargain.,1,0.9285615640711636,1,0.42856156407116364
+Amazon,106,"Pros:-Good camera - very nice pictures , also has cool styles like black and white, and more.","pros:-good camera - very nice pictures , also has cool styles like black and white, and more.",1,0.9951716987802475,1,0.49517169878024747
+Amazon,110,I purcashed this for the car charger and it does not work.,i purcashed this for the car charger and it does not work.,0,0.17296554269634593,0,0.3270344573036541
+Amazon,111,"Sound quality on both end is excellent, I use headset to call my wife and ask my wife to use headset to call me !2.","sound quality on both end is excellent, i use headset to call my wife and ask my wife to use headset to call me !2.",1,0.7054857011148623,1,0.2054857011148623
+Amazon,112,This phone is slim and light and the display is beautiful.,this phone is slim and light and the display is beautiful.,1,0.9514688926824848,1,0.4514688926824848
+Amazon,115,Absolutely great.,absolutely great.,1,0.9885940719725976,1,0.48859407197259763
+Amazon,118,It is very comfortable on the ear.,it is very comfortable on the ear.,1,0.6970756694685104,1,0.1970756694685104
+Amazon,120,)Setup couldn't have been simpler.,)setup could not have been simpler.,1,0.2235591456379737,0,0.2764408543620263
+Amazon,122,Could not get strong enough signal.,could not get strong enough signal.,0,0.11367929304206714,0,0.38632070695793286
+Amazon,123,Iam very pleased with my purchase.,iam very pleased with my purchase.,1,0.8970221529950051,1,0.3970221529950051
+Amazon,131,It is so small and you don't even realize that it is there after a while of getting used to it.,it is so small and you do not even realize that it is there after a while of getting used to it.,1,0.0756457553439686,0,0.4243542446560314
+Amazon,132,The accompanied software is almost brilliant.,the accompanied software is almost brilliant.,1,0.20272167837754154,0,0.2972783216224585
+Amazon,134,!I definitly recommend!!,!i definitly recommend!!,1,0.9081134784162378,1,0.4081134784162378
+Amazon,137,Very good stuff for the price.,very good stuff for the price.,1,0.9916234186846435,1,0.49162341868464354
+Amazon,141,What a waste.,what a waste.,0,0.14611036287730061,0,0.3538896371226994
+Amazon,144,very disappointed.,very disappointed.,0,0.03915397794468995,0,0.46084602205531006
+Amazon,145,The phone takes FOREVER to charge like 2 to 5 hours literally.,the phone takes forever to charge like 2 to 5 hours literally.,0,0.11285255323850937,0,0.3871474467614906
+Amazon,153,I had absolutely no problem with this headset linking to my 8530 Blackberry Curve!,i had absolutely no problem with this headset linking to my 8530 blackberry curve!,1,0.2920998392496392,0,0.20790016075036077
+Amazon,173,How can that be?The audio quality is poor.,how can that be?the audio quality is poor.,0,0.04887566667838743,0,0.45112433332161256
+Amazon,174,The iGo chargers and tips are really great.,the igo chargers and tips are really great.,1,0.9892175959636815,1,0.48921759596368153
+Amazon,176,Superb Phone on a Great Network.,superb phone on a great network.,1,0.9837204557282601,1,0.48372045572826006
+Amazon,178,"I put the latest OS on it (v1.15g), and it now likes to slow to a crawl and lock up every once in a while.","i put the latest os on it (v1.15g), and it now likes to slow to a crawl and lock up every once in a while.",0,0.5754314741625184,1,0.07543147416251839
+Amazon,183,The sound quality is good and functionality is awesome.,the sound quality is good and functionality is awesome.,1,0.9947201091172975,1,0.49472010911729747
+Amazon,194,I have had problems wit hit dropping signal and more.,i have had problems wit hit dropping signal and more.,0,0.7203502379404523,1,0.22035023794045228
+Amazon,198,Bad Choice.,bad choice.,0,0.03757301463057469,0,0.4624269853694253
+Amazon,204,The best electronics of the available FM Transmitters.,the best electronics of the available fm transmitters.,1,0.989817104449822,1,0.48981710444982196
+Amazon,215,fast service.,fast service.,1,0.577280148660344,1,0.07728014866034405
+Amazon,233,Don't waste your $$$ on this one.,do not waste your $$$ on this one.,0,0.02598545464674854,0,0.47401454535325144
+Amazon,237,best bluetooth on the market.,best bluetooth on the market.,1,0.9368487032343691,1,0.4368487032343691
+Amazon,240,Do not make the same mistake as me.,do not make the same mistake as me.,0,0.008809287864251714,0,0.4911907121357483
+Amazon,241,Big Disappointment with calendar sync.,big disappointment with calendar sync.,0,0.11957539158326894,0,0.3804246084167311
+Amazon,244,"No additional ear gels provided, and no instructions whatsoever.","no additional ear gels provided, and no instructions whatsoever.",0,0.05933936540920888,0,0.44066063459079113
+Amazon,245,It defeats the purpose of a bluetooth headset.,it defeats the purpose of a bluetooth headset.,0,0.7531190283915336,1,0.25311902839153355
+Amazon,248,Nice headphones for the price and they work great!,nice headphones for the price and they work great!,1,0.9812992325291607,1,0.48129923252916074
+Amazon,250,"It is very comfortable to wear as well, which is probably the most important aspect about using a case.","it is very comfortable to wear as well, which is probably the most important aspect about using a case.",1,0.8303400765296483,1,0.33034007652964825
+Amazon,255,This product had a strong rubber/petroleum smell that was unbearable after a while and caused me to return it,this product had a strong rubber/petroleum smell that was unbearable after a while and caused me to return it,0,0.05579868549026006,0,0.44420131450973993
+Amazon,257,"The cable looks so thin and flimsy, it is scary.","the cable looks so thin and flimsy, it is scary.",0,0.7555071992179668,1,0.25550719921796683
+Amazon,272,Worked perfectly!,worked perfectly!,1,0.8429988956683978,1,0.3429988956683978
+Amazon,274,I gave it 5 stars because of the sound quality.,i gave it 5 stars because of the sound quality.,1,0.8510827711384925,1,0.3510827711384925
+Amazon,291,Great Phone.,great phone.,1,0.9926657577712696,1,0.49266575777126964
+Amazon,292,Don't buy it.,do not buy it.,0,0.01373245083216636,0,0.48626754916783366
+Amazon,294,DO NOT PURCHASE THIS PHONE.,do not purchase this phone.,0,0.009249578953077143,0,0.49075042104692285
+Amazon,297,"Works great, when my cat attacked the phone he scratched the protective strip instead of destroying the screen.","works great, when my cat attacked the phone he scratched the protective strip instead of destroying the screen.",1,0.9620264027493433,1,0.46202640274934326
+Amazon,300,Battery life still not long enough in Motorola Razor V3i.,battery life still not long enough in motorola razor v3i.,0,0.1611611895644117,0,0.3388388104355883
+Amazon,301,Sending it back.,sending it back.,0,0.15188373383107376,0,0.3481162661689262
+Amazon,313,Also its slim enough to fit into my alarm clock docking station without removing the case.,also its slim enough to fit into my alarm clock docking station without removing the case.,1,0.7756679663458518,1,0.2756679663458518
+Amazon,318,This is definitely a must have if your state does not allow cell phone usage while driving.,this is definitely a must have if your state does not allow cell phone usage while driving.,1,0.5713272921947362,1,0.07132729219473621
+Amazon,320,I love this device.,i love this device.,1,0.9651157522797414,1,0.46511575227974145
+Amazon,324,I was able to do voice dialing in the car with no problem.,i was able to do voice dialing in the car with no problem.,1,0.22873658292139326,0,0.27126341707860674
+Amazon,325,"I have 2-3 bars on my cell phone when I am home, but you cant not hear anything.","i have 2-3 bars on my cell phone when i am home, but you cant not hear anything.",0,0.2789759353421425,0,0.2210240646578575
+Amazon,338,Very disappointing.,very disappointing.,0,0.055082644407175106,0,0.4449173555928249
+Amazon,339,"It was an inexpensive piece, but I would still have expected better quality.","it was an inexpensive piece, but i would still have expected better quality.",0,0.15746432859523163,0,0.34253567140476837
+Amazon,345,Worst customer service.,worst customer service.,0,0.030214337312819053,0,0.46978566268718097
+Amazon,348,Good audio quality.,good audio quality.,1,0.9225543526047271,1,0.42255435260472707
+Amazon,353,"Comfortable, Nice Range, Good Battery Life.","comfortable, nice range, good battery life.",1,0.9956354761183648,1,0.4956354761183648
+Amazon,358,"First off the reception sucks, I have never had more than 2 bars, ever.","first off the reception sucks, i have never had more than 2 bars, ever.",0,0.08578678083710349,0,0.4142132191628965
+Amazon,362,"Also, if your phone is dropped, this case is not going to save it, specially when dropped face down.","also, if your phone is dropped, this case is not going to save it, specially when dropped face down.",0,0.200522822033517,0,0.299477177966483
+Amazon,377,Protects the phone on all sides.,protects the phone on all sides.,1,0.6803441668108966,1,0.1803441668108966
+Amazon,379,"Clear Skype Calls, Long Battery Life, Long Range.","clear skype calls, long battery life, long range.",1,0.6601075727809548,1,0.16010757278095478
+Amazon,385,Magical Help.,magical help.,1,0.46588570296174775,0,0.03411429703825225
+Amazon,390,The company shipped my product very promptly and it works well.,the company shipped my product very promptly and it works well.,1,0.96371395355661,1,0.46371395355661005
+Amazon,396,Better than you'd expect.,better than you'd expect.,1,0.8954811809831964,1,0.3954811809831964
+Amazon,406,I especially love the long battery life.,i especially love the long battery life.,1,0.9436600415340728,1,0.4436600415340728
+Amazon,414,We received a WHITE colored battery that goes DEAD after a couple hoursTHe original used to last a week - but still lasts longer than thereplacement,we received a white colored battery that goes dead after a couple hoursthe original used to last a week - but still lasts longer than thereplacement,0,0.3398114217169959,0,0.1601885782830041
+Amazon,423,Oh and I forgot to also mention the weird color effect it has on your phone.,oh and i forgot to also mention the weird color effect it has on your phone.,0,0.8781601210716455,1,0.37816012107164554
+Amazon,428,"Another note about this phone's appearance is that it really looks rather bland, especially in the all black model.","another note about this phone's appearance is that it really looks rather bland, especially in the all black model.",0,0.27939427769224345,0,0.22060572230775655
+Amazon,434,I highly recommend this modest priced cellular phone.,i highly recommend this modest priced cellular phone.,1,0.9674134186099608,1,0.4674134186099608
+Amazon,437,I wish I could return the unit and get back my money.,i wish i could return the unit and get back my money.,0,0.04326589108795586,0,0.45673410891204413
+Amazon,438,Awsome Device Works Great!!.,awsome device works great!!.,1,0.9989994893365438,1,0.4989994893365438
+Amazon,450,There's really nothing bad I can say about this headset.,there's really nothing bad i can say about this headset.,0,0.18613066836686012,0,0.3138693316331399
+Amazon,453,"My colleague & I now get great reception.A little expensive, but performance is great.","my colleague & i now get great reception.a little expensive, but performance is great.",1,0.9836733669193565,1,0.4836733669193565
+Amazon,465,poor voice clarity.,poor voice clarity.,0,0.21427612953460548,0,0.2857238704653945
+Amazon,470,"Looks great and is strong.""","looks great and is strong.""",1,0.957022522690273,1,0.457022522690273
+Amazon,480,I'd like to return it.,i'd like to return it.,0,0.1749248695001037,0,0.32507513049989634
+Amazon,483,"After charging overnight, these batteries work great.","after charging overnight, these batteries work great.",1,0.7083644826259536,1,0.20836448262595364
+Amazon,485,I love this phone!.,i love this phone!.,1,0.9575435452511724,1,0.45754354525117236
+Amazon,490,This results in the phone being either stuck at max volume or mute.,this results in the phone being either stuck at max volume or mute.,0,0.09783290866838952,0,0.4021670913316105
+Amazon,496,Plug was the wrong size.,plug was the wrong size.,0,0.14265778173372073,0,0.35734221826627927
+Amazon,499,Bad Purchase.,bad purchase.,0,0.010438189953961164,0,0.4895618100460388
+Amazon,504,I would have given no star if I was able.,i would have given no star if i was able.,0,0.2793921897861768,0,0.2206078102138232
+Amazon,506,"The sound quality for the device is unacceptable.Unless you are in a really quiet area, you almost hear nothing.","the sound quality for the device is unacceptable.unless you are in a really quiet area, you almost hear nothing.",0,0.2804610392957336,0,0.21953896070426637
+Amazon,511,This frog phone charm is adorable and very eye catching.,this frog phone charm is adorable and very eye catching.,1,0.8819406343611145,1,0.3819406343611145
+Amazon,518,"I received my orders well within the shipping timeframe, everything was in good working order and overall, I am very excited to have this source.","i received my orders well within the shipping timeframe, everything was in good working order and overall, i am very excited to have this source.",1,0.9128732497146632,1,0.4128732497146632
+Amazon,521,My only complaint is the standard sound volume is a little low even when turned up to 5(of 5),my only complaint is the standard sound volume is a little low even when turned up to 5(of 5),0,0.10383151927433565,0,0.39616848072566435
+Amazon,523,I ended up sliding it on the edge of my pants or back pockets instead.,i ended up sliding it on the edge of my pants or back pockets instead.,1,0.2635163087726085,0,0.2364836912273915
+Amazon,528,The noise shield is incrediable.,the noise shield is incrediable.,1,0.5094805609245936,1,0.009480560924593595
+Amazon,529,No real improvement.,no real improvement.,0,0.12258275159913065,0,0.3774172484008693
+Amazon,533,Unfortunately it's easy to accidentally activate them with the gentle-touch buttons if you accidentally touch the phone to your face while listening.,unfortunately it's easy to accidentally activate them with the gentle-touch buttons if you accidentally touch the phone to your face while listening.,0,0.4238182302058947,0,0.07618176979410529
+Amazon,546,"No shifting, no bubbling, no peeling, not even a scratch, NOTHING!I couldn't be more happier with my new one for the Droid.","no shifting, no bubbling, no peeling, not even a scratch, nothing!i could not be more happier with my new one for the droid.",1,0.006389176137483384,0,0.4936108238625166
+Amazon,548,Trying to make a call on these is an exercise in frustration.,trying to make a call on these is an exercise in frustration.,0,0.37567763968498225,0,0.12432236031501775
+Amazon,551,"I love the camera, it's really pretty good quality.","i love the camera, it's really pretty good quality.",1,0.9920768558855981,1,0.49207685588559813
+Amazon,553,Its a total package.,its a total package.,1,0.09285273945339319,0,0.4071472605466068
+Amazon,556,It's AGGRAVATING!,it's aggravating!,0,0.7755710953720958,1,0.2755710953720958
+Amazon,560,"None of it works, just don't buy it.","none of it works, just do not buy it.",0,0.05363663213126116,0,0.44636336786873887
+Amazon,562,Please dont waste your money.,please dont waste your money.,0,0.09062236703642136,0,0.40937763296357865
+Amazon,563,"All in all, I'm quite satisfied with this purchase.","all in all, i'm quite satisfied with this purchase.",1,0.5999478142046658,1,0.09994781420466581
+Amazon,570,It's A PIECE OF CRAP!,it's a piece of crap!,0,0.03288491576574778,0,0.46711508423425224
+Amazon,583,"Voice Quality, Signal Strength, Dropped Calls.","voice quality, signal strength, dropped calls.",0,0.32156206425885053,0,0.17843793574114947
+Amazon,586,"It feels poorly constructed, the menus are difficult to navigate, and the buttons are so recessed that it is difficult to push them.","it feels poorly constructed, the menus are difficult to navigate, and the buttons are so recessed that it is difficult to push them.",0,0.13976694360865455,0,0.36023305639134545
+Amazon,605,Poor Construction.,poor construction.,0,0.03929273498967275,0,0.46070726501032727
+Amazon,609,"It is cheap, and it feel and look just as cheap.","it is cheap, and it feel and look just as cheap.",0,0.30156378679965334,0,0.19843621320034666
+Amazon,615,the worst phone from samsung...crap..... this crappy Samsung E715.. is the worst i have ever seeen.,the worst phone from samsung...crap..... this crappy samsung e715.. is the worst i have ever seeen.,0,0.020410038680192043,0,0.47958996131980797
+Amazon,622,DO NOT BUY DO NOT BUYIT SUCKS,do not buy do not buyit sucks,0,0.000900147605587361,0,0.4990998523944126
+Amazon,626,Very Dissapointing Performance.,very dissapointing performance.,0,0.8525492981176184,1,0.35254929811761837
+Amazon,628,This phone might well be the worst I've ever had in any brand.,this phone might well be the worst i've ever had in any brand.,0,0.11767635208148573,0,0.38232364791851425
+Amazon,631,Don't bother - go to the store.,do not bother - go to the store.,0,0.10484871147597692,0,0.3951512885240231
+Amazon,634,You get what you pay for I guess.,you get what you pay for i guess.,0,0.3761855525024088,0,0.12381444749759118
+Amazon,639,I used bitpim (a free program you can find on the internet)to transfer data to the phone.The price of the cable was excellent.,i used bitpim (a free program you can find on the internet)to transfer data to the phone.the price of the cable was excellent.,1,0.9464361890787139,1,0.44643618907871385
+Amazon,644,"They do not last forever, but is not overly expensive to replace.Easy to operate and the sound is much better than others I have tried.","they do not last forever, but is not overly expensive to replace.easy to operate and the sound is much better than others i have tried.",1,0.4964777920559664,0,0.003522207944033573
+Amazon,648,Great phone.,great phone.,1,0.9926657577712696,1,0.49266575777126964
+Amazon,651,Battery is terrible.,battery is terrible.,0,0.052642874915091405,0,0.4473571250849086
+Amazon,655,"The charger arrived within the promised timeframe, but it did not work.","the charger arrived within the promised timeframe, but it did not work.",0,0.05998292533621187,0,0.44001707466378814
+Amazon,656,"No ear loop needed, it's tiny and the sound is great.","no ear loop needed, it's tiny and the sound is great.",1,0.9555653459686488,1,0.45556534596864884
+Amazon,679,"It works fine on my Motorola 325 cellphone, and a lot better than the worn-out battery did.","it works fine on my motorola 325 cellphone, and a lot better than the worn-out battery did.",1,0.9671476558422801,1,0.46714765584228013
+Amazon,685,Chinese Forgeries Abound!.,chinese forgeries abound!.,0,0.570200923387401,1,0.07020092338740103
+Amazon,688,i would advise to not purchase this item it never worked very well.,i would advise to not purchase this item it never worked very well.,0,0.18612633999141986,0,0.31387366000858014
+Amazon,689,Too bad you have to pay up to $$$ a month for the service!,too bad you have to pay up to $$$ a month for the service!,0,0.04260647108343731,0,0.4573935289165627
+Amazon,695,The design might be ergonomic in theory but I could not stand having these in my ear.,the design might be ergonomic in theory but i could not stand having these in my ear.,0,0.030683269644796757,0,0.46931673035520327
+Amazon,698,It doesn't make you look cool.,it does not make you look cool.,0,0.20029512717121123,0,0.29970487282878877
+Amazon,708,This is cool because most cases are just open there allowing the screen to get all scratched up.,this is cool because most cases are just open there allowing the screen to get all scratched up.,1,0.6064747251008428,1,0.10647472510084277
+Amazon,712,"It lasts less than 3o minutes, if I actually try to use the phone.My wife has the same phone with the same problem.","it lasts less than 3o minutes, if i actually try to use the phone.my wife has the same phone with the same problem.",0,0.2685254173015248,0,0.2314745826984752
+Amazon,714,"jabra ear gels ""R"" the best!.","jabra ear gels ""r"" the best!.",1,0.9625734378937183,1,0.4625734378937183
+Amazon,716,The phone crashed completely and now I have to get it replaced.,the phone crashed completely and now i have to get it replaced.,0,0.4303282893011922,0,0.06967171069880779
+Amazon,717,"It quit working after I'd used it for about 18 months, so I just purchased another one because this is the best headset I've ever owned.","it quit working after i'd used it for about 18 months, so i just purchased another one because this is the best headset i've ever owned.",1,0.5715623305038581,1,0.07156233050385807
+Amazon,721,"Good value, works fine - power via USB, car, or wall outlet.","good value, works fine - power via usb, car, or wall outlet.",1,0.9678988720445951,1,0.4678988720445951
+Amazon,723,This is simply the BEST bluetooth headset for sound quality!,this is simply the best bluetooth headset for sound quality!,1,0.943548098918075,1,0.443548098918075
+Amazon,731,This product is great... it makes working a lot easier I can go to the copier while waiting on hold for something.,this product is great... it makes working a lot easier i can go to the copier while waiting on hold for something.,1,0.852851795310013,1,0.352851795310013
+Amazon,737,Krussel Always good.,krussel always good.,1,0.9966815489948783,1,0.49668154899487826
+Amazon,752,disappointing.,disappointing.,0,0.01603642011788969,0,0.4839635798821103
+Amazon,766,in addition it feels &amp; looks as if the phone is all lightweight cheap plastic.,in addition it feels & looks as if the phone is all lightweight cheap plastic.,0,0.6223523853150009,1,0.12235238531500092
+Amazon,771,AFter the first charge kept going dead after 12 minutes.,after the first charge kept going dead after 12 minutes.,0,0.04832851689881911,0,0.4516714831011809
+Amazon,778,WORTHWHILE.,worthwhile.,1,0.666434898777748,1,0.16643489877774797
+Amazon,782,I bought these hoping I could make my Bluetooth headset fit better but these things made it impossible to wear.,i bought these hoping i could make my bluetooth headset fit better but these things made it impossible to wear.,0,0.5392879918330583,1,0.03928799183305831
+Amazon,788,It is simple to use and I like it.,it is simple to use and i like it.,1,0.7182344373785144,1,0.21823443737851445
+Amazon,792,I own 2 of these cases and would order another.,i own 2 of these cases and would order another.,1,0.832307630891601,1,0.332307630891601
+Amazon,793,Great Phone.,great phone.,1,0.9926657577712696,1,0.49266575777126964
+Amazon,795,"The internet access was fine, it the rare instance that it worked.","the internet access was fine, it the rare instance that it worked.",0,0.9058454493077651,1,0.4058454493077651
+Amazon,798,A good quality bargain.. I bought this after I bought a cheapy from Big Lots that sounded awful and people on the other end couldn't hear me.,a good quality bargain.. i bought this after i bought a cheapy from big lots that sounded awful and people on the other end could not hear me.,1,0.06363391507441306,0,0.43636608492558693
+Amazon,802,For the price this was a great deal.,for the price this was a great deal.,1,0.9701602566911682,1,0.47016025669116823
+Amazon,807,"At first I thought I was grtting a good deal at $7.44, until I plugged it into my phone (V3c Razr).","at first i thought i was grtting a good deal at $7.44, until i plugged it into my phone (v3c razr).",0,0.8969735629343462,1,0.39697356293434616
+Amazon,812,#1 It Works - #2 It is Comfortable.,#1 it works - #2 it is comfortable.,1,0.9657420877807446,1,0.46574208778074455
+Amazon,813,Battery charge-life is quite long.,battery charge-life is quite long.,1,0.21133224016886512,0,0.2886677598311349
+Amazon,816,I checked everywhere and there is no feature for it which is really disappointing.,i checked everywhere and there is no feature for it which is really disappointing.,0,0.15724329436014112,0,0.3427567056398589
+Amazon,817,Product is exactly as described.,product is exactly as described.,1,0.6348766644824044,1,0.13487666448240443
+Amazon,825,Awkward to use and unreliable.,awkward to use and unreliable.,0,0.3861219570195947,0,0.11387804298040533
+Amazon,826,The shipping time was also very quick!,the shipping time was also very quick!,1,0.6527573218046235,1,0.15275732180462354
+Amazon,828,Good case!.,good case!.,1,0.9895501941169695,1,0.48955019411696954
+Amazon,831,Unfortunately it did not work.,unfortunately it did not work.,0,0.00814152700724571,0,0.4918584729927543
+Amazon,853,I have read other's reviews here but I haven't had any problem with it.,i have read other's reviews here but i have not had any problem with it.,1,0.19520388091946117,0,0.30479611908053883
+Amazon,868,"Nice case, feels good in your hands.","nice case, feels good in your hands.",1,0.9911922673843253,1,0.4911922673843253
+Amazon,871,Works fine.,works fine.,1,0.9857670262461444,1,0.48576702624614443
+Amazon,873,I was very pleased to see that I could replace my well travled swivel holster for my Blackberry flip.,i was very pleased to see that i could replace my well travled swivel holster for my blackberry flip.,1,0.5852079938811953,1,0.08520799388119527
+Amazon,879,Does not work for listening to music with the cingular 8125.,does not work for listening to music with the cingular 8125.,0,0.01932557437438596,0,0.480674425625614
+Amazon,880,"It seems completely secure, both holding on to my belt, and keeping the iPhone inside.","it seems completely secure, both holding on to my belt, and keeping the iphone inside.",1,0.9330231346402608,1,0.43302313464026077
+Amazon,885,"I am pairing this with my iphone, and I could not be happier with it so far.","i am pairing this with my iphone, and i could not be happier with it so far.",1,0.4073695637992859,0,0.0926304362007141
+Amazon,896,It was quite comfortable in the ear.,it was quite comfortable in the ear.,1,0.41884180800229776,0,0.08115819199770224
+Amazon,897,Great phone.,great phone.,1,0.9926657577712696,1,0.49266575777126964
+Amazon,899,Everything about this product is wrong.First,everything about this product is wrong.first,0,0.3955181378436646,0,0.10448186215633543
+Amazon,909,"I can hear while I'm driving in the car, and usually don't even have to put it on it's loudest setting.","i can hear while i'm driving in the car, and usually do not even have to put it on it's loudest setting.",1,0.040408969472518506,0,0.4595910305274815
+Amazon,913,It always cuts out and makes a beep beep beep sound then says signal failed.,it always cuts out and makes a beep beep beep sound then says signal failed.,0,0.3100842105015646,0,0.1899157894984354
+Amazon,918,Leopard Print is wonderfully wild!.,leopard print is wonderfully wild!.,1,0.5757125279070316,1,0.07571252790703165
+Amazon,926,Motorola finally got the voice quality of a bluetooth headset right.,motorola finally got the voice quality of a bluetooth headset right.,1,0.6532023465541104,1,0.15320234655411036
+Amazon,927,It looses connection to the phone even when it is within a couple feet between the two.,it looses connection to the phone even when it is within a couple feet between the two.,0,0.49413682350705873,0,0.005863176492941269
+Amazon,930,As I said above....PRETTY USELESS!,as i said above....pretty useless!,0,0.2961940625496723,0,0.2038059374503277
+Amazon,937,I kept catching the cable on the seat and I had to pull the phone out to turn it on an off.,i kept catching the cable on the seat and i had to pull the phone out to turn it on an off.,0,0.2596086578735737,0,0.24039134212642632
+Amazon,942,I have tried these cables with my computer and my iPod and it works just fine.,i have tried these cables with my computer and my ipod and it works just fine.,1,0.9587048909311163,1,0.4587048909311163
+Amazon,946,It is easy to turn on and off when you are in the car and the volume controls are quite accessable.,it is easy to turn on and off when you are in the car and the volume controls are quite accessable.,1,0.49118354212706805,0,0.008816457872931949
+Amazon,954,It didn't charge for me.,it did not charge for me.,0,0.0323193776099162,0,0.4676806223900838
+Amazon,958,Love it.. Great armband.,love it.. great armband.,1,0.9981685288009877,1,0.4981685288009877
+Amazon,965,It's pretty easy.,it's pretty easy.,1,0.9689663455440198,1,0.46896634554401984
+Amazon,968,Beautiful styling though.,beautiful styling though.,1,0.9670521841724214,1,0.46705218417242145
+Amazon,971,I plugged it in only to find out not a darn thing worked.,i plugged it in only to find out not a darn thing worked.,0,0.11749352353612921,0,0.3825064764638708
+Amazon,983,don't waste your money.,do not waste your money.,0,0.014810274785656932,0,0.48518972521434306
+Amazon,987,You also cannot take pictures with it in the case because the lense is covered.,you also can not take pictures with it in the case because the lense is covered.,0,0.2520878282976955,0,0.2479121717023045
+Amazon,988,Phone falls out easily.,phone falls out easily.,0,0.4296180483559171,0,0.0703819516440829
+Amazon,994,disappointed.,disappointed.,0,0.04244198256538694,0,0.45755801743461305
+Amazon,995,Kind of flops around.,kind of flops around.,0,0.40768312229166737,0,0.09231687770833263
+IMDb,3,"Attempting artiness with black & white and clever camera angles, the movie disappointed - became even more ridiculous - as the acting was poor and the plot and lines almost non-existent.  ","attempting artiness with black & white and clever camera angles, the movie disappointed - became even more ridiculous - as the acting was poor and the plot and lines almost non-existent.",0,0.07124213930212327,0,0.42875786069787675
+IMDb,4,Very little music or anything to speak of.  ,very little music or anything to speak of.,0,0.3100857997230307,0,0.1899142002769693
+IMDb,5,The best scene in the movie was when Gerardo is trying to find a song that keeps running through his head.  ,the best scene in the movie was when gerardo is trying to find a song that keeps running through his head.,1,0.891100553956694,1,0.39110055395669396
+IMDb,9,A bit predictable.  ,a bit predictable.,0,0.3075031863370709,0,0.1924968136629291
+IMDb,13,The Songs Were The Best And The Muppets Were So Hilarious.  ,the songs were the best and the muppets were so hilarious.,1,0.8651290000658084,1,0.3651290000658084
+IMDb,14,It Was So Cool.  ,it was so cool.,1,0.8099152033248692,1,0.3099152033248692
+IMDb,37,This game rocks.  ,this game rocks.,1,0.956762201958272,1,0.456762201958272
+IMDb,44,But it's just not funny.  ,but it's just not funny.,0,0.46674084688031153,0,0.03325915311968847
+IMDb,45,But even the talented Carrell can't save this.  ,but even the talented carrell can not save this.,0,0.13647656822962298,0,0.36352343177037705
+IMDb,49,"But whatever it was that cost them so much, it didn't translate to quality, that's for sure.  ","but whatever it was that cost them so much, it did not translate to quality, that's for sure.",0,0.07907192858220619,0,0.4209280714177938
+IMDb,54,"On the negative, it's insipid enough to cause regret for another 2 hours of life wasted in front of the screen.  ","on the negative, it's insipid enough to cause regret for another 2 hours of life wasted in front of the screen.",0,0.2761854775317423,0,0.22381452246825773
+IMDb,55,"Long, whiny and pointless.  ","long, whiny and pointless.",0,0.5728597741003746,1,0.07285977410037459
+IMDb,57,"Excellent cast, story line, performances.  ","excellent cast, story line, performances.",1,0.7859429809832715,1,0.28594298098327153
+IMDb,62,All in all I give this one a resounding 9 out of 10.  ,all in all i give this one a resounding 9 out of 10.,1,0.552381548941014,1,0.05238154894101399
+IMDb,65,I was very disappointed in the movie.  ,i was very disappointed in the movie.,0,0.12111422027709155,0,0.37888577972290843
+IMDb,72,"Often the dialogue doesn't really follow from one line to another, or fit the surroundings.  ","often the dialogue does not really follow from one line to another, or fit the surroundings.",0,0.02766291937544237,0,0.47233708062455765
+IMDb,73,"It crackles with an unpredictable, youthful energy - but honestly, i found it hard to follow and concentrate on it meanders so badly.  ","it crackles with an unpredictable, youthful energy - but honestly, i found it hard to follow and concentrate on it meanders so badly.",0,0.6947772083957793,1,0.19477720839577928
+IMDb,74,There are some generally great things in it.  ,there are some generally great things in it.,1,0.7776363294808354,1,0.2776363294808354
+IMDb,80,"He is an amazing film artist, one of the most important whoever lived.  ","he is an amazing film artist, one of the most important whoever lived.",1,0.9830327302748123,1,0.4830327302748123
+IMDb,81,"I'm glad this pretentious piece of s*** didn't do as planned by the Dodge stratus Big Shots... It's gonna help movie makers who aren't in the very restrained ""movie business"" of Québec.  ","i'm glad this pretentious piece of s*** did not do as planned by the dodge stratus big shots... it's gonna help movie makers who are not in the very restrained ""movie business"" of québec.",0,0.017052332260533046,0,0.48294766773946696
+IMDb,86,Give this one a look.  ,give this one a look.,1,0.40882293673408915,0,0.09117706326591085
+IMDb,95,The only suspense I was feeling was the frustration at just how retarded the girls were.  ,the only suspense i was feeling was the frustration at just how retarded the girls were.,0,0.03174686134403799,0,0.468253138655962
+IMDb,97,The scenes are often funny and occasionally touching as the characters evaluate their lives and where they are going.  ,the scenes are often funny and occasionally touching as the characters evaluate their lives and where they are going.,1,0.8795468025402486,1,0.37954680254024864
+IMDb,101,I don't think you will be disappointed.  ,i do not think you will be disappointed.,1,0.4014233238657949,0,0.09857667613420512
+IMDb,105,Too politically correct.  ,too politically correct.,0,0.05660008761398097,0,0.44339991238601906
+IMDb,106,Very disappointing.  ,very disappointing.,0,0.055082644407175106,0,0.4449173555928249
+IMDb,107,"The only thing really worth watching was the scenery and the house, because it is beautiful.  ","the only thing really worth watching was the scenery and the house, because it is beautiful.",1,0.66929925818725,1,0.16929925818725
+IMDb,111,"The acting helps the writing along very well (maybe the idiot-savant sister could have been played better), and it is a real joy to watch.  ","the acting helps the writing along very well (maybe the idiot-savant sister could have been played better), and it is a real joy to watch.",1,0.8090085233986247,1,0.3090085233986247
+IMDb,112,The directing and the cinematography aren't quite as good.  ,the directing and the cinematography are not quite as good.,0,0.2963596618795315,0,0.2036403381204685
+IMDb,113,"The movie was so boring, that I sometimes found myself occupied peaking in the paper instead of watching (never happened during a Columbo movie before!  ","the movie was so boring, that i sometimes found myself occupied peaking in the paper instead of watching (never happened during a columbo movie before!",0,0.19294233927196733,0,0.30705766072803264
+IMDb,124,I'd advise anyone to go and see it.  ,i'd advise anyone to go and see it.,1,0.8758545445404377,1,0.37585454454043765
+IMDb,125,Brilliant!  ,brilliant!,1,0.5898389517759268,1,0.08983895177592682
+IMDb,126,10/10  ,10/10,1,0.9411448102821058,1,0.44114481028210584
+IMDb,130,"However, this didn't make up for the fact that overall, this was a tremendously boring movie.  ","however, this did not make up for the fact that overall, this was a tremendously boring movie.",0,0.08429984336778346,0,0.41570015663221654
+IMDb,134,"All in all, a great disappointment.  ","all in all, a great disappointment.",0,0.7340620581927593,1,0.23406205819275927
+IMDb,143,"It is an hour and half waste of time, following a bunch of very pretty high schoolers whine and cry about life.  ","it is an hour and half waste of time, following a bunch of very pretty high schoolers whine and cry about life.",0,0.3467633957616504,0,0.15323660423834962
+IMDb,146,"This movie is a pure disaster, the story is stupid and the editing is the worst I have seen, it confuses you incredibly.  ","this movie is a pure disaster, the story is stupid and the editing is the worst i have seen, it confuses you incredibly.",0,0.11883048155489545,0,0.38116951844510455
+IMDb,150,The only possible way this movie could be redeemed would be as MST3K fodder.  ,the only possible way this movie could be redeemed would be as mst3k fodder.,0,0.037111448445645415,0,0.4628885515543546
+IMDb,155,"Again, no plot at all.  ","again, no plot at all.",0,0.03220630118419795,0,0.4677936988158021
+IMDb,157,Worst hour and a half of my life!Oh my gosh!  ,worst hour and a half of my life!oh my gosh!,0,0.30379306503565284,0,0.19620693496434716
+IMDb,159,I hate movies like that.  ,i hate movies like that.,0,0.19098993831698596,0,0.30901006168301404
+IMDb,172,This movie now joins Revenge of the Boogeyman and Zombiez as part of the hellish trinity of horror films.  ,this movie now joins revenge of the boogeyman and zombiez as part of the hellish trinity of horror films.,0,0.5003609918378806,1,0.00036099183788063094
+IMDb,174,I mean this in a terrible way.  ,i mean this in a terrible way.,0,0.02154361414126181,0,0.4784563858587382
+IMDb,180,The kids are annoying.  ,the kids are annoying.,0,0.4007092101856126,0,0.09929078981438738
+IMDb,186,Highly unrecommended.  ,highly unrecommended.,0,0.8202127069857275,1,0.32021270698572746
+IMDb,191,"Garbo, who showed right off the bat that her talents could carry over from the silent era (I wanted to see some of her silent work, but Netflix doesn't seem to be stocking them.  ","garbo, who showed right off the bat that her talents could carry over from the silent era (i wanted to see some of her silent work, but netflix does not seem to be stocking them.",1,0.03859767585341414,0,0.4614023241465859
+IMDb,203,John Wayne did an incredible job for being so young in the movie industry.  ,john wayne did an incredible job for being so young in the movie industry.,1,0.893072080326478,1,0.393072080326478
+IMDb,206,I really don't see how anyone could enjoy this movie.  ,i really do not see how anyone could enjoy this movie.,0,0.04406003406720275,0,0.45593996593279723
+IMDb,207,I don't think I've ever seen a movie half as boring as this self-indulgent piece of junk.  ,i do not think i've ever seen a movie half as boring as this self-indulgent piece of junk.,0,0.006881101168471857,0,0.49311889883152815
+IMDb,209,"Another thing I didn't really like is when a character got punched in the face, a gallon of blood would spew forth soon after.  ","another thing i did not really like is when a character got punched in the face, a gallon of blood would spew forth soon after.",0,0.13834648911088243,0,0.36165351088911757
+IMDb,211,His performance is simply genius.  ,his performance is simply genius.,1,0.8536884279708292,1,0.3536884279708292
+IMDb,227,"He can bore you to pieces, and kill the momentum of a movie, quicker than anyone else.  ","he can bore you to pieces, and kill the momentum of a movie, quicker than anyone else.",0,0.6959697017032147,1,0.1959697017032147
+IMDb,228,"Schrader has made a resume full of lousy, amateurish films.  ","schrader has made a resume full of lousy, amateurish films.",0,0.4511615599562224,0,0.048838440043777576
+IMDb,229,"When I first watched this movie, in the 80s, I loved it.  ","when i first watched this movie, in the 80s, i loved it.",1,0.7785998474168951,1,0.27859984741689514
+IMDb,234,"Woa, talk about awful.  ","woa, talk about awful.",0,0.03571033093936617,0,0.46428966906063385
+IMDb,235,Do not waste your time.  ,do not waste your time.,0,0.016045611630962537,0,0.4839543883690375
+IMDb,245,"Regrettably, the film fails.  ","regrettably, the film fails.",0,0.3312980512461508,0,0.1687019487538492
+IMDb,246,"The movie lacks visual interest, drama, expression of feeling, and celebration of the very patriotism that underlines the narrative.  ","the movie lacks visual interest, drama, expression of feeling, and celebration of the very patriotism that underlines the narrative.",0,0.6063858982723184,1,0.10638589827231837
+IMDb,254,The acting sucked.  ,the acting sucked.,0,0.03866401013446721,0,0.4613359898655328
+IMDb,256,That was nice.  ,that was nice.,1,0.8505992960628295,1,0.35059929606282947
+IMDb,259,"Overall, this movie was cheap trash.  ","overall, this movie was cheap trash.",0,0.31335194217010215,0,0.18664805782989785
+IMDb,260,"But this movie is not funny, considering the ridiculousness of it.  ","but this movie is not funny, considering the ridiculousness of it.",0,0.4796983290443458,0,0.020301670955654216
+IMDb,266,"All things considered, a job very well done.  ","all things considered, a job very well done.",1,0.8784756580602084,1,0.37847565806020844
+IMDb,267,Thanks good a movie like this was done and released.  ,thanks good a movie like this was done and released.,1,0.9322547737636119,1,0.4322547737636119
+IMDb,271,"It is an excellent drama, an excellent thriller, and an excellent film.  ","it is an excellent drama, an excellent thriller, and an excellent film.",1,0.9922057416634674,1,0.4922057416634674
+IMDb,277,I thoroughly enjoyed it when Christopher Eccleston took control of the TARDIS and the continuation of the series.  ,i thoroughly enjoyed it when christopher eccleston took control of the tardis and the continuation of the series.,1,0.8674448539667902,1,0.36744485396679016
+IMDb,279,If it was to turn my good day feeling into a night of disturbing memories than I guess he succeeded.  ,if it was to turn my good day feeling into a night of disturbing memories than i guess he succeeded.,0,0.6036204272605995,1,0.1036204272605995
+IMDb,283,Here's where the movie really pi**ed me off.  ,here's where the movie really pi**ed me off.,0,0.21330906711818168,0,0.28669093288181835
+IMDb,289,Really bad.  ,really bad.,0,0.021584604873769505,0,0.4784153951262305
+IMDb,290,"Even Billy Bob couldn't rise above the script, which was worse.  ","even billy bob could not rise above the script, which was worse.",0,0.025992515684611202,0,0.4740074843153888
+IMDb,301,"I recommend this for EVERYONE who loves film, movies, anything...A Work of Art!  ","i recommend this for everyone who loves film, movies, anything...a work of art!",1,0.9154835141750673,1,0.41548351417506735
+IMDb,310,"But when someone strives for greatness and poetry, but delivers a muddled (and often ridiculous) story, a bunch of disparate scenes, pretentious dialogue... Then you get the worst kind of a movie that some other reviewer very accurately defined as ""pretentious crap"".  ","but when someone strives for greatness and poetry, but delivers a muddled (and often ridiculous) story, a bunch of disparate scenes, pretentious dialogue... then you get the worst kind of a movie that some other reviewer very accurately defined as ""pretentious crap"".",0,0.10531506339404183,0,0.39468493660595816
+IMDb,319,All the characters in this film are tremendously well played.  ,all the characters in this film are tremendously well played.,1,0.9850961070530335,1,0.4850961070530335
+IMDb,320,And I really did find them funny.  ,and i really did find them funny.,1,0.8554835788055006,1,0.35548357880550063
+IMDb,321,This is actually a very smart movie.  ,this is actually a very smart movie.,1,0.8198104770141682,1,0.3198104770141682
+IMDb,322,There is a brilliant twist ending.  ,there is a brilliant twist ending.,1,0.3432562557872649,0,0.15674374421273513
+IMDb,333,To call this movie a drama is ridiculous!  ,to call this movie a drama is ridiculous!,0,0.29981403477706997,0,0.20018596522293003
+IMDb,334,Started watching this but didn't believe in any of the characters.  ,started watching this but did not believe in any of the characters.,0,0.103994156049733,0,0.396005843950267
+IMDb,360,The things that the four kids get themselves into is absolutely hilarious to watch.  ,the things that the four kids get themselves into is absolutely hilarious to watch.,1,0.22983840778923395,0,0.2701615922107661
+IMDb,362,"Much more interesting, more action, more suspense, and less of the unneeded controversy.  ","much more interesting, more action, more suspense, and less of the unneeded controversy.",1,0.31542142434849796,0,0.18457857565150204
+IMDb,373,"There was a few pathetic attempts to give the characters some depth, but it didn't really work into the rest of the plot.  ","there was a few pathetic attempts to give the characters some depth, but it did not really work into the rest of the plot.",0,0.021995829994851526,0,0.4780041700051485
+IMDb,379,This totally UNfunny movie is so over the top and pathetic and unrealistic that throughout the whole 90 minutes of utter torture I probably looked at my watch about 70000 times!  ,this totally unfunny movie is so over the top and pathetic and unrealistic that throughout the whole 90 minutes of utter torture i probably looked at my watch about 70000 times!,0,0.06794746339837013,0,0.4320525366016299
+IMDb,381,All this movie does is make you sick watching all these slackers make excuses for their stupid actions for 90 minutes.  ,all this movie does is make you sick watching all these slackers make excuses for their stupid actions for 90 minutes.,0,0.037917521019745125,0,0.4620824789802549
+IMDb,387,"After watching this film, I wanted to learn more about the works of this artist.  ","after watching this film, i wanted to learn more about the works of this artist.",1,0.302724871027092,0,0.197275128972908
+IMDb,388,"I highly recommend this movie for anyone interested in art, poetry, theater, politics, or Japanese history.  ","i highly recommend this movie for anyone interested in art, poetry, theater, politics, or japanese history.",1,0.9193220076427678,1,0.41932200764276784
+IMDb,392,This is high adventure at its best.  ,this is high adventure at its best.,1,0.48492668945278067,0,0.015073310547219332
+IMDb,394,Having to humour him just to get by and get through the day was so apt.  ,having to humour him just to get by and get through the day was so apt.,1,0.4912704557340007,0,0.008729544265999312
+IMDb,404,It's a feel-good film and that's how I felt when I came out of the cinema!  ,it's a feel-good film and that's how i felt when i came out of the cinema!,1,0.7950811258108833,1,0.2950811258108833
+IMDb,405,It has northern humour and positive about the community it represents.  ,it has northern humour and positive about the community it represents.,1,0.8655673592345539,1,0.36556735923455386
+IMDb,407,I liked it.  ,i liked it.,1,0.9776940229728038,1,0.47769402297280383
+IMDb,408,I couldn't take them seriously.  ,i could not take them seriously.,0,0.05365584292116948,0,0.4463441570788305
+IMDb,410,Vivian Schilling did an excellent job with the script.  ,vivian schilling did an excellent job with the script.,1,0.8934035831034949,1,0.3934035831034949
+IMDb,414,The camera really likes her in this movie.  ,the camera really likes her in this movie.,1,0.6607576436626097,1,0.1607576436626097
+IMDb,420,"Only like 3 or 4 buildings used, a couple of locations MAYBE, & poor hummh!  ","only like 3 or 4 buildings used, a couple of locations maybe, & poor hummh!",0,0.05486191322167681,0,0.44513808677832317
+IMDb,423,"I just cant explain this movie more than romantic,charming,hilarious,and adorable.The junkyard scenes are funny,all the junkyard dogs have something special.Too funny i laughed,kids will LOVE it.Buy it when it comes out,it has new features!  ","i just cant explain this movie more than romantic,charming,hilarious,and adorable.the junkyard scenes are funny,all the junkyard dogs have something special.too funny i laughed,kids will love it.buy it when it comes out,it has new features!",1,0.982511364417202,1,0.482511364417202
+IMDb,432,I am not a filmmaker nor am I a director but I would hide my head in the sand if I'd spent whatever amount of money and time on this movie.  ,i am not a filmmaker nor am i a director but i would hide my head in the sand if i'd spent whatever amount of money and time on this movie.,0,0.2617608480399305,0,0.2382391519600695
+IMDb,435,1/10 - and only because there is no setting for 0/10.  ,1/10 - and only because there is no setting for 0/10.,0,0.15617050467736063,0,0.3438294953226394
+IMDb,450,"I won't say any more - I don't like spoilers, so I don't want to be one, but I believe this film is worth your time.  ","i will not say any more - i do not like spoilers, so i do not want to be one, but i believe this film is worth your time.",1,0.04395487566179372,0,0.45604512433820626
+IMDb,455,"I wasn't expecting Oscar material, but this?  ","i was not expecting oscar material, but this?",0,0.0924444924857954,0,0.4075555075142046
+IMDb,457,This film (and I use that word loosely) is an insult to the movie-going public.  ,this film (and i use that word loosely) is an insult to the movie-going public.,0,0.801245625688368,1,0.301245625688368
+IMDb,459,"This gets a 1 out of 10, simply because there's nothing lower.  ","this gets a 1 out of 10, simply because there's nothing lower.",0,0.19684493620162513,0,0.30315506379837487
+IMDb,462,"Victor McLaglen was even bad, and Brian DonLevy was almost unrecognizable.  ","victor mclaglen was even bad, and brian donlevy was almost unrecognizable.",0,0.015214731321479432,0,0.48478526867852056
+IMDb,467,"Whatever the producer was going for, he missed entirely.  ","whatever the producer was going for, he missed entirely.",0,0.6747225265223449,1,0.17472252652234488
+IMDb,469,I knew when I saw the film that more great things were to come from this gifted actor.  ,i knew when i saw the film that more great things were to come from this gifted actor.,1,0.5922563253938449,1,0.09225632539384487
+IMDb,474,The awful dialogue and hopeless overacting by everyone who gets shot top off a real waste of space and time.  ,the awful dialogue and hopeless overacting by everyone who gets shot top off a real waste of space and time.,0,0.12312092220809882,0,0.37687907779190116
+IMDb,480,"Of course, the acting is blah.  ","of course, the acting is blah.",0,0.5521235267421899,1,0.052123526742189896
+IMDb,481,The acting by the whole cast could be put on a scale and balanced perfectly between overacting and underacting.  ,the acting by the whole cast could be put on a scale and balanced perfectly between overacting and underacting.,0,0.7318275915240604,1,0.2318275915240604
+IMDb,482,"And, FINALLY, after all that, we get to an ending that would've been great had it been handled by competent people and not Jerry Falwell.  ","and, finally, after all that, we get to an ending that would've been great had it been handled by competent people and not jerry falwell.",0,0.671883749480799,1,0.171883749480799
+IMDb,508,"By the time the film ended, I not only disliked it, I despised it.  ","by the time the film ended, i not only disliked it, i despised it.",0,0.13018318865702366,0,0.36981681134297634
+IMDb,511,"Things happen, characters personalities change, plot twists occur for no real reason other than that script calls for it.  ","things happen, characters personalities change, plot twists occur for no real reason other than that script calls for it.",0,0.18297159158151402,0,0.317028408418486
+IMDb,514,This is probably the most irritating show I have ever seen in my entire life.  ,this is probably the most irritating show i have ever seen in my entire life.,0,0.1803058364195488,0,0.3196941635804512
+IMDb,515,It is indescribably the most annoying and idiotic show I have ever seen.  ,it is indescribably the most annoying and idiotic show i have ever seen.,0,0.21204023378419154,0,0.28795976621580843
+IMDb,516,Everything about it is just bad.  ,everything about it is just bad.,0,0.33152900021908466,0,0.16847099978091534
+IMDb,517,"I could not understand, what kind of idiot would produce this mess in the first place not to mention several season.  ","i could not understand, what kind of idiot would produce this mess in the first place not to mention several season.",0,0.0651501824889215,0,0.4348498175110785
+IMDb,520,Final Word: This Show is a real torture!!  ,final word: this show is a real torture!!,0,0.18991464086480134,0,0.31008535913519863
+IMDb,525,"Full of unconvincing cardboard characters it is blandly written by Edward Chodorov, who also produced, and is surprisingly directed by Jean Negulesco from whom one would expect a great deal more.  ","full of unconvincing cardboard characters it is blandly written by edward chodorov, who also produced, and is surprisingly directed by jean negulesco from whom one would expect a great deal more.",0,0.9469475158571916,1,0.4469475158571916
+IMDb,528,And if that isn't enough of a mess of a movie for you - the picture is also marred with a constant use of studio sets and indoor exteriors.  ,and if that is not enough of a mess of a movie for you - the picture is also marred with a constant use of studio sets and indoor exteriors.,0,0.40397019348087926,0,0.09602980651912074
+IMDb,529,Whatever prompted such a documentary is beyond me!  ,whatever prompted such a documentary is beyond me!,0,0.42683792299207673,0,0.07316207700792327
+IMDb,534,add betty white and jean smart and you have a great cast - everyone played their parts really well.  ,add betty white and jean smart and you have a great cast - everyone played their parts really well.,1,0.9989089076732327,1,0.4989089076732327
+IMDb,542,This second appearance of Mickey Mouse (following the silent PLANE CRAZY earlier that year) is probably his most famous film--mostly because it was so ground-breaking.  ,this second appearance of mickey mouse (following the silent plane crazy earlier that year) is probably his most famous film--mostly because it was so ground-breaking.,1,0.42845161511651536,0,0.07154838488348464
+IMDb,547,"The bipolarity of the ruthless thug (one minute a ruthless killer, the next minute a Luv's diaper commercial) is completely unconvincing.  ","the bipolarity of the ruthless thug (one minute a ruthless killer, the next minute a luv's diaper commercial) is completely unconvincing.",0,0.5322356983398443,1,0.0322356983398443
+IMDb,570,"Okay, I like to consider myself a fair critic, so I'll give credit where credit's due--the creature effects were actually pretty cool.  ","okay, i like to consider myself a fair critic, so i'll give credit where credit's due--the creature effects were actually pretty cool.",1,0.7640659215410729,1,0.2640659215410729
+IMDb,578,The film's sole bright spot was Jonah Hill (who will look almost unrecognizable to fans of the recent Superbad due to the amount of weight he lost in the interim).  ,the film's sole bright spot was jonah hill (who will look almost unrecognizable to fans of the recent superbad due to the amount of weight he lost in the interim).,1,0.8709553821959253,1,0.3709553821959253
+IMDb,579,"With the originality and freshness of the first movie now spent, this remake had little else to offer.  ","with the originality and freshness of the first movie now spent, this remake had little else to offer.",0,0.39367264494826626,0,0.10632735505173374
+IMDb,580,The budget was evidently very limited.  ,the budget was evidently very limited.,0,0.3021715902760658,0,0.19782840972393417
+IMDb,581,"This was reflected not only in the cast, but also in the below-par script, which borrowed much from the earlier classic.  ","this was reflected not only in the cast, but also in the below-par script, which borrowed much from the earlier classic.",0,0.06845542412819089,0,0.4315445758718091
+IMDb,591,I can't believe there's even a sequel to this!  ,i can not believe there's even a sequel to this!,0,0.04374601123357952,0,0.4562539887664205
+IMDb,592,Which is precisely why I am giving it such a bad review!  ,which is precisely why i am giving it such a bad review!,0,0.07442423717101088,0,0.4255757628289891
+IMDb,593,"Being a 90's child, I truly enjoyed this show and I can proudly say that I enjoyed it big time and even more than the classical WB cartoons.  ","being a 90's child, i truly enjoyed this show and i can proudly say that i enjoyed it big time and even more than the classical wb cartoons.",1,0.8613848234826943,1,0.3613848234826943
+IMDb,594,"But ""Tiny Toons"" kept the 90's vibe and delivered one of the most popular, funny, and underrated cartoons ever created.  ","but ""tiny toons"" kept the 90's vibe and delivered one of the most popular, funny, and underrated cartoons ever created.",1,0.8734053463200533,1,0.3734053463200533
+IMDb,596,"Easily, none other cartoon made me laugh in a tender way (before getting into dark sitcoms oriented for teenagers).  ","easily, none other cartoon made me laugh in a tender way (before getting into dark sitcoms oriented for teenagers).",1,0.20551712663811364,0,0.2944828733618864
+IMDb,613,"The characters are interesting and you want to find out more about them the longer the movie goes on, and I think people will be surprised by who does and doesn't make it.  ","the characters are interesting and you want to find out more about them the longer the movie goes on, and i think people will be surprised by who does and does not make it.",1,0.6843277288138488,1,0.18432772881384885
+IMDb,620,Don't miss it.  ,do not miss it.,1,0.0016876509312428267,0,0.49831234906875715
+IMDb,623,"But above all the exquisite visual composition of each moment, with inventive and elegant use of close-up, camera angle and lighting, including pointillistic faux home movie footage, is a wonder and joy to behold.  ","but above all the exquisite visual composition of each moment, with inventive and elegant use of close-up, camera angle and lighting, including pointillistic faux home movie footage, is a wonder and joy to behold.",1,0.9469079171891919,1,0.4469079171891919
+IMDb,624,"It's as continuously beautiful to look at as a Bertolucci, but the relationships here are more convincing and the narrative more engaging than some of that master's work.  ","it's as continuously beautiful to look at as a bertolucci, but the relationships here are more convincing and the narrative more engaging than some of that master's work.",1,0.3180716349858439,0,0.1819283650141561
+IMDb,631,"I had always known that Errol Flynn was a brilliant actor as he was my dads favourite actor, and I grew up watching his films as a child.  ","i had always known that errol flynn was a brilliant actor as he was my dads favourite actor, and i grew up watching his films as a child.",1,0.7072814259213691,1,0.2072814259213691
+IMDb,637,"Jimmy Stewart is as ever a great hero for Hitchcock, the story rips along to its cool climax at an embassy function, but it lacks the brooding menace of Hitchcock's black and white, low-budget original.  ","jimmy stewart is as ever a great hero for hitchcock, the story rips along to its cool climax at an embassy function, but it lacks the brooding menace of hitchcock's black and white, low-budget original.",1,0.876791965737876,1,0.376791965737876
+IMDb,639,I have to say that this film was excellently produced and tops the ratings as a typical sci fi film!  ,i have to say that this film was excellently produced and tops the ratings as a typical sci fi film!,1,0.688424724195612,1,0.18842472419561196
+IMDb,646,"This movie is so mind-bendingly awful, it couldn't have even been created.  ","this movie is so mind-bendingly awful, it could not have even been created.",0,0.07895011523510355,0,0.42104988476489646
+IMDb,649,This movie does an excellent job of revealing the complexity of the task and the incredible challenges facing South Africa.  ,this movie does an excellent job of revealing the complexity of the task and the incredible challenges facing south africa.,1,0.9879676683316406,1,0.4879676683316406
+IMDb,653,Don't be afraid of subtitles........ its worth a little aversion therapy 10/10  ,do not be afraid of subtitles........ its worth a little aversion therapy 10/10,1,0.1326823864622224,0,0.3673176135377776
+IMDb,654,Excellent performance.  ,excellent performance.,1,0.983959941079875,1,0.48395994107987494
+IMDb,655,There still are good actors around!  ,there still are good actors around!,1,0.5922264957225882,1,0.09222649572258823
+IMDb,660,"If you love death and decay, and Shakespears lyrics... this is the one.  ","if you love death and decay, and shakespears lyrics... this is the one.",1,0.8655323442897419,1,0.3655323442897419
+IMDb,668,It is not good.  ,it is not good.,0,0.08588876602756002,0,0.41411123397244
+IMDb,670,Then the film just dropped the ball.  ,then the film just dropped the ball.,0,0.29233113551265055,0,0.20766886448734945
+IMDb,674,All of the main players are mesmerising.  ,all of the main players are mesmerising.,1,0.6265408056261818,1,0.12654080562618175
+IMDb,675,Tom Wilkinson broke my heart at the end... and everyone else's judging by the amount of fumbling for hankies and hands going up to faces among males and females alike.  ,tom wilkinson broke my heart at the end... and everyone else's judging by the amount of fumbling for hankies and hands going up to faces among males and females alike.,1,0.781738549054954,1,0.281738549054954
+IMDb,680,The aerial scenes were well-done.  ,the aerial scenes were well-done.,1,0.5178032864306858,1,0.01780328643068585
+IMDb,682,"The film gives meaning to the phrase, ""Never in the history of human conflict has so much been owed by so many to so few.  ","the film gives meaning to the phrase, ""never in the history of human conflict has so much been owed by so many to so few.",1,0.46004301593908525,0,0.039956984060914746
+IMDb,687,This is just a great movie.  ,this is just a great movie.,1,0.9704831165428208,1,0.4704831165428208
+IMDb,688,10 out of 10 stars.  ,10 out of 10 stars.,1,0.8147218089791305,1,0.3147218089791305
+IMDb,690,It's so bad it's actually worth seeing just for that reason.  ,it's so bad it's actually worth seeing just for that reason.,0,0.29286909605753353,0,0.20713090394246647
+IMDb,691,Punishment Park is a brilliant piece of cinema.  ,punishment park is a brilliant piece of cinema.,1,0.3704840184012363,0,0.1295159815987637
+IMDb,693,This is one of Peter Watkins most accessible films.  ,this is one of peter watkins most accessible films.,1,0.6958348252998902,1,0.19583482529989016
+IMDb,698,"It's a mediocre, miserable, hollow, laughable and predictable piece of garbage.  ","it's a mediocre, miserable, hollow, laughable and predictable piece of garbage.",0,0.08873598653039026,0,0.4112640134696097
+IMDb,704,"The results, well, are a shame.  ","the results, well, are a shame.",0,0.6347167675557188,1,0.13471676755571882
+IMDb,705,DELETE this film from your mind!  ,delete this film from your mind!,0,0.5047789552012383,1,0.0047789552012382774
+IMDb,719,"Top line: Don't waste your time and money on this one, its as bad as it comes.  ","top line: do not waste your time and money on this one, its as bad as it comes.",0,0.028547085304592344,0,0.4714529146954077
+IMDb,722,"So mediocre in every aspect that it just becomes a dull, uninteresting mess, this is one of the most forgettable movies I've seen.  ","so mediocre in every aspect that it just becomes a dull, uninteresting mess, this is one of the most forgettable movies i've seen.",0,0.5638472382749844,1,0.0638472382749844
+IMDb,725,"Seriously, it's not worth wasting your, or your kid's time on.  ","seriously, it's not worth wasting your, or your kid's time on.",0,0.11266468753046219,0,0.3873353124695378
+IMDb,727,It will drive you barking mad!  ,it will drive you barking mad!,0,0.6015732046650341,1,0.10157320466503406
+IMDb,733,") a happy, wonderful, feel good ending!  ",") a happy, wonderful, feel good ending!",1,0.9986008300311235,1,0.49860083003112354
+IMDb,740,What on earth is Irons doing in this film?  ,what on earth is irons doing in this film?,0,0.656379522870073,1,0.15637952287007295
+IMDb,745,"Emily Watson's character is very strong, and she has only to give a quick glance and you understand everything.  ","emily watson's character is very strong, and she has only to give a quick glance and you understand everything.",1,0.5057786975659833,1,0.0057786975659832596
+IMDb,767,And it was boring.  ,and it was boring.,0,0.07350071806647476,0,0.42649928193352526
+IMDb,770,"It's a fresh, subtle, and rather sublime effect.  ","it's a fresh, subtle, and rather sublime effect.",1,0.8359812625589168,1,0.3359812625589168
+IMDb,789,10/10  ,10/10,1,0.9411448102821058,1,0.44114481028210584
+IMDb,799,"It is wonderful and inspiring to watch, and I hope that it gets released again on to video or DVD.  ","it is wonderful and inspiring to watch, and i hope that it gets released again on to video or dvd.",1,0.9128111715378568,1,0.41281117153785685
+IMDb,827,"The film deserves strong kudos for taking this stand, for having exceptional acting from its mostly lesser-known cast and for the super-intelligent script that doesn't insult the audience or take the easy way out when it comes to white racism.  ","the film deserves strong kudos for taking this stand, for having exceptional acting from its mostly lesser-known cast and for the super-intelligent script that does not insult the audience or take the easy way out when it comes to white racism.",1,0.2635607531681684,0,0.2364392468318316
+IMDb,828,"Plus, with the movie's rather modest budget and fast running time, it does an amazing job!  ","plus, with the movie's rather modest budget and fast running time, it does an amazing job!",1,0.9566415825639992,1,0.4566415825639992
+IMDb,833,"It was that year, however, that reminded us that Huston was still at the top of his game as evinced by his faithful adaptation of James Joyce's acclaimed novella ""The Dead.  ","it was that year, however, that reminded us that huston was still at the top of his game as evinced by his faithful adaptation of james joyce's acclaimed novella ""the dead.",1,0.29298664086322285,0,0.20701335913677715
+IMDb,834,"Feelings, thoughts...Gabriel's discomfort during the dance...all these intangibles leap to life and come within the viewer's grasp in Huston's portrayal.  ","feelings, thoughts...gabriel's discomfort during the dance...all these intangibles leap to life and come within the viewer's grasp in huston's portrayal.",1,0.7203280151257393,1,0.2203280151257393
+IMDb,840,He surely doesn't know how to make a coherent action movie from the screenwriter of Air Force One who was only obliged to write the script just for a big sum of money.  ,he surely does not know how to make a coherent action movie from the screenwriter of air force one who was only obliged to write the script just for a big sum of money.,0,0.10585839824690267,0,0.3941416017530973
+IMDb,846,"Call me a nut, but I think this is one of the best movies ever.  ","call me a nut, but i think this is one of the best movies ever.",1,0.9253826624610546,1,0.4253826624610546
+IMDb,853,The acting is beyond abysmal.  ,the acting is beyond abysmal.,0,0.3654361672328335,0,0.1345638327671665
+IMDb,858,"In short, don't bother with this movie.  ","in short, do not bother with this movie.",0,0.07818334883750871,0,0.4218166511624913
+IMDb,860,"The best scene in the movie is at the end, but I won't spoil it.  ","the best scene in the movie is at the end, but i will not spoil it.",1,0.6235999557077017,1,0.12359995570770166
+IMDb,863,A film not easily forgotten.  ,a film not easily forgotten.,1,0.05457830563371465,0,0.44542169436628537
+IMDb,865,The scripting of the subtle comedy is unmatched by any movie in recent years.  ,the scripting of the subtle comedy is unmatched by any movie in recent years.,1,0.8032136588083181,1,0.3032136588083181
+IMDb,866,"The characters are interesting, even if a bit predictable.  ","the characters are interesting, even if a bit predictable.",1,0.732919000438009,1,0.23291900043800895
+IMDb,875,What the hell kind of crap is that?!  ,what the hell kind of crap is that?!,0,0.09790682053389131,0,0.4020931794661087
+IMDb,915,I saw this short film on HBO the other day and absolutely loved it.  ,i saw this short film on hbo the other day and absolutely loved it.,1,0.8867888488937701,1,0.3867888488937701
+IMDb,920,"Characters are one-dimensional, even the good guys and especially the bad guys.  ","characters are one-dimensional, even the good guys and especially the bad guys.",0,0.6552284944243136,1,0.15522849442431363
+IMDb,922,"Not much dialogue, not much music, the whole film was shot as elaborately and aesthetically like a sculpture.  ","not much dialogue, not much music, the whole film was shot as elaborately and aesthetically like a sculpture.",1,0.056639214505821975,0,0.443360785494178
+IMDb,927,"Funny, clever, hip - just like Pray's previous film, Hype!  ","funny, clever, hip - just like pray's previous film, hype!",1,0.9613546207573139,1,0.4613546207573139
+IMDb,928,It was a long time that i didn't see a so charismatic actor on screen.  ,it was a long time that i did not see a so charismatic actor on screen.,1,0.3401036944432082,0,0.1598963055567918
+IMDb,938,"They are so easy to love, but even more easy to identify with.  ","they are so easy to love, but even more easy to identify with.",1,0.9479397275462866,1,0.44793972754628664
+IMDb,945,"However, after finally watching this film, I realized that not only had I had a closed mind to the brilliance it depicts, I also found myself watching it over and over again.  ","however, after finally watching this film, i realized that not only had i had a closed mind to the brilliance it depicts, i also found myself watching it over and over again.",1,0.3890681491019291,0,0.1109318508980709
+IMDb,947,Brilliance indeed.  ,brilliance indeed.,1,0.6583410394665589,1,0.15834103946655886
+IMDb,949,Think of the film being like a dream.  ,think of the film being like a dream.,1,0.835835088037476,1,0.33583508803747597
+IMDb,960,I have recommended it to friends.  ,i have recommended it to friends.,1,0.3933888986991951,0,0.10661110130080492
+IMDb,967,"Each track commands sentiment, actually contributing to the scenes and characters.  ","each track commands sentiment, actually contributing to the scenes and characters.",1,0.853578486536397,1,0.353578486536397
+IMDb,972,The art style has the appearance of crayon/pencil drawings and is wonderfully colorful and fanciful.  ,the art style has the appearance of crayon/pencil drawings and is wonderfully colorful and fanciful.,1,0.8846509741737055,1,0.38465097417370553
+IMDb,973,"If you act in such a film, you should be glad that you're gonna drift away from earth as far as possible!  ","if you act in such a film, you should be glad that you're gonna drift away from earth as far as possible!",0,0.4998545207134408,0,0.0001454792865592247
+IMDb,974,"This one wants to surf on the small wave of space movies in 1998 (Deep Impact and Armageddon), and this one fails everywhere.  ","this one wants to surf on the small wave of space movies in 1998 (deep impact and armageddon), and this one fails everywhere.",0,0.41354309754324287,0,0.08645690245675713
+IMDb,980,It is a very well acted and done TV Movie.  ,it is a very well acted and done tv movie.,1,0.9452137218467925,1,0.44521372184679253
+IMDb,984,"If you have not seen this movie, I definitely recommend it!  ","if you have not seen this movie, i definitely recommend it!",1,0.6298301339687384,1,0.12983013396873844
+IMDb,988,This movie is well-balanced with comedy and drama and I thoroughly enjoyed myself.  ,this movie is well-balanced with comedy and drama and i thoroughly enjoyed myself.,1,0.9707127280198979,1,0.47071272801989794
+IMDb,990,":) Anyway, the plot flowed smoothly and the male-bonding scenes were a hoot.  ",":) anyway, the plot flowed smoothly and the male-bonding scenes were a hoot.",1,0.09651081511964255,0,0.40348918488035745
+Yelp,5,The selection on the menu was great and so were the prices.,the selection on the menu was great and so were the prices.,1,0.9410997351781406,1,0.4410997351781406
+Yelp,10,A great touch.,a great touch.,1,0.9999239480532882,1,0.4999239480532882
+Yelp,11,Service was very prompt.,service was very prompt.,1,0.5508583061087455,1,0.05085830610874553
+Yelp,12,Would not go back.,would not go back.,0,0.039853902304944296,0,0.4601460976950557
+Yelp,17,Highly recommended.,highly recommended.,1,0.8861756401574707,1,0.38617564015747075
+Yelp,19,"This place is not worth your time, let alone Vegas.","this place is not worth your time, let alone vegas.",0,0.20627626042556982,0,0.2937237395744302
+Yelp,25,So they performed.,so they performed.,1,0.7126697979954523,1,0.21266979799545227
+Yelp,28,"This hole in the wall has great Mexican street tacos, and friendly staff.","this hole in the wall has great mexican street tacos, and friendly staff.",1,0.978842711214531,1,0.47884271121453104
+Yelp,29,"Took an hour to get our food only 4 tables in restaurant my food was Luke warm, Our sever was running around like he was totally overwhelmed.","took an hour to get our food only 4 tables in restaurant my food was luke warm, our sever was running around like he was totally overwhelmed.",0,0.16594988870668753,0,0.33405011129331247
+Yelp,33,I found this place by accident and I could not be happier.,i found this place by accident and i could not be happier.,1,0.3266633411315477,0,0.1733366588684523
+Yelp,36,The only redeeming quality of the restaurant was that it was very inexpensive.,the only redeeming quality of the restaurant was that it was very inexpensive.,1,0.33146770537814435,0,0.16853229462185565
+Yelp,40,Service sucks.,service sucks.,0,0.05540635261176701,0,0.444593647388233
+Yelp,41,The shrimp tender and moist.,the shrimp tender and moist.,1,0.6807213858844903,1,0.18072138588449027
+Yelp,53,Their chow mein is so good!,their chow mein is so good!,1,0.9844800697554831,1,0.4844800697554831
+Yelp,56,"Loved it...friendly servers, great food, wonderful and imaginative menu.","loved it...friendly servers, great food, wonderful and imaginative menu.",1,0.9984243034791814,1,0.49842430347918143
+Yelp,62,This place receives stars for their APPETIZERS!!!,this place receives stars for their appetizers!!!,1,0.5418920083658596,1,0.0418920083658596
+Yelp,80,There is so much good food in Vegas that I feel cheated for wasting an eating opportunity by going to Rice and Company.,there is so much good food in vegas that i feel cheated for wasting an eating opportunity by going to rice and company.,0,0.6753472338463197,1,0.17534723384631967
+Yelp,83,The turkey and roast beef were bland.,the turkey and roast beef were bland.,0,0.08471130475289382,0,0.4152886952471062
+Yelp,85,The pan cakes everyone are raving about taste like a sugary disaster tailored to the palate of a six year old.,the pan cakes everyone are raving about taste like a sugary disaster tailored to the palate of a six year old.,0,0.3219647199185759,0,0.1780352800814241
+Yelp,104,"I LOVED their mussels cooked in this wine reduction, the duck was tender, and their potato dishes were delicious.","i loved their mussels cooked in this wine reduction, the duck was tender, and their potato dishes were delicious.",1,0.9388060601277952,1,0.4388060601277952
+Yelp,110,Sooooo good!!,sooooo good!!,1,0.9995211000612833,1,0.49952110006128325
+Yelp,113,This is a really fantastic Thai restaurant which is definitely worth a visit.,this is a really fantastic thai restaurant which is definitely worth a visit.,1,0.9537750993013648,1,0.45377509930136484
+Yelp,117,It was pretty gross!,it was pretty gross!,0,0.508550351330479,1,0.008550351330478989
+Yelp,120,"Although I very much liked the look and sound of this place, the actual experience was a bit disappointing.","although i very much liked the look and sound of this place, the actual experience was a bit disappointing.",0,0.4476103415600896,0,0.05238965843991039
+Yelp,123,Service was fine and the waitress was friendly.,service was fine and the waitress was friendly.,1,0.9094218241044101,1,0.4094218241044101
+Yelp,131,This place is way too overpriced for mediocre food.,this place is way too overpriced for mediocre food.,0,0.04167394679616062,0,0.4583260532038394
+Yelp,137,I had a seriously solid breakfast here.,i had a seriously solid breakfast here.,1,0.8162702208156083,1,0.3162702208156083
+Yelp,139,"He was extremely rude and really, there are so many other restaurants I would love to dine at during a weekend in Vegas.","he was extremely rude and really, there are so many other restaurants i would love to dine at during a weekend in vegas.",0,0.4951432644853392,0,0.004856735514660815
+Yelp,141,Don't do it!!!!,do not do it!!!!,0,0.0028452450647143837,0,0.4971547549352856
+Yelp,142,The waiter wasn't helpful or friendly and rarely checked on us.,the waiter was not helpful or friendly and rarely checked on us.,0,0.3387578475370861,0,0.1612421524629139
+Yelp,143,My husband and I ate lunch here and were very disappointed with the food and service.,my husband and i ate lunch here and were very disappointed with the food and service.,0,0.25276868461016744,0,0.24723131538983256
+Yelp,144,And the red curry had so much bamboo shoots and wasn't very tasty to me.,and the red curry had so much bamboo shoots and was not very tasty to me.,0,0.2885230407665895,0,0.21147695923341048
+Yelp,147,"The menu is always changing, food quality is going down & service is extremely slow.","the menu is always changing, food quality is going down & service is extremely slow.",0,0.26413314194109344,0,0.23586685805890656
+Yelp,162,I was seated immediately.,i was seated immediately.,1,0.33410779761474335,0,0.16589220238525665
+Yelp,163,"Their menu is diverse, and reasonably priced.","their menu is diverse, and reasonably priced.",1,0.9479499379363733,1,0.4479499379363733
+Yelp,166,DELICIOUS!!,delicious!!,1,0.9893615571343336,1,0.4893615571343336
+Yelp,178,"The atmosphere is modern and hip, while maintaining a touch of coziness.","the atmosphere is modern and hip, while maintaining a touch of coziness.",1,0.7325917162962171,1,0.2325917162962171
+Yelp,179,"Not a weekly haunt, but definitely a place to come back to every once in a while.","not a weekly haunt, but definitely a place to come back to every once in a while.",1,0.5552753738909849,1,0.055275373890984913
+Yelp,180,We literally sat there for 20 minutes with no one asking to take our order.,we literally sat there for 20 minutes with no one asking to take our order.,0,0.2256677807516757,0,0.2743322192483243
+Yelp,184,It was probably dirt.,it was probably dirt.,0,0.09087483772644368,0,0.40912516227355633
+Yelp,186,I ordered the Lemon raspberry ice cocktail which was also incredible.,i ordered the lemon raspberry ice cocktail which was also incredible.,1,0.8125891522377854,1,0.3125891522377854
+Yelp,187,"The food sucked, which we expected but it sucked more than we could have imagined.","the food sucked, which we expected but it sucked more than we could have imagined.",0,0.07600813374040805,0,0.42399186625959195
+Yelp,190,"Also were served hot bread and butter, and home made potato chips with bacon bits on top....very original and very good.","also were served hot bread and butter, and home made potato chips with bacon bits on top....very original and very good.",1,0.957091318784268,1,0.457091318784268
+Yelp,191,you can watch them preparing the delicious food!),you can watch them preparing the delicious food!),1,0.9355768786367785,1,0.4355768786367785
+Yelp,193,"When my order arrived, one of the gyros was missing.","when my order arrived, one of the gyros was missing.",0,0.900283801971054,1,0.40028380197105395
+Yelp,194,"I had a salad with the wings, and some ice cream for dessert and left feeling quite satisfied.","i had a salad with the wings, and some ice cream for dessert and left feeling quite satisfied.",1,0.6924064013329138,1,0.19240640133291376
+Yelp,200,It is worth the drive.,it is worth the drive.,1,0.3494712042798374,0,0.1505287957201626
+Yelp,203,The warm beer didn't help.,the warm beer did not help.,0,0.08058971024746533,0,0.4194102897525347
+Yelp,206,Very good lunch spot.,very good lunch spot.,1,0.9807183627514828,1,0.48071836275148283
+Yelp,211,"If that bug never showed up I would have given a 4 for sure, but on the other side of the wall where this bug was climbing was the kitchen.","if that bug never showed up i would have given a 4 for sure, but on the other side of the wall where this bug was climbing was the kitchen.",0,0.3360335320074794,0,0.16396646799252063
+Yelp,214,Won't go back.,will not go back.,0,0.30111629238844245,0,0.19888370761155755
+Yelp,215,Extremely Tasty!,extremely tasty!,1,0.2579868012797807,0,0.2420131987202193
+Yelp,217,Soggy and not good.,soggy and not good.,0,0.2975332676394924,0,0.2024667323605076
+Yelp,219,Which are small and not worth the price.,which are small and not worth the price.,0,0.4953149182062084,0,0.004685081793791623
+Yelp,229,"As for the ""mains,"" also uninspired.","as for the ""mains,"" also uninspired.",0,0.586573265513133,1,0.08657326551313305
+Yelp,233,Very very fun chef.,very very fun chef.,1,0.7815115795282399,1,0.2815115795282399
+Yelp,237,"The descriptions said ""yum yum sauce"" and another said ""eel sauce"", yet another said ""spicy mayo""...well NONE of the rolls had sauces on them.","the descriptions said ""yum yum sauce"" and another said ""eel sauce"", yet another said ""spicy mayo""...well none of the rolls had sauces on them.",0,0.6399038244905696,1,0.1399038244905696
+Yelp,238,"I'd say that would be the hardest decision... Honestly, all of M's dishes taste how they are supposed to taste (amazing).","i'd say that would be the hardest decision... honestly, all of m's dishes taste how they are supposed to taste (amazing).",1,0.37415345667860844,0,0.12584654332139156
+Yelp,241,Horrible - don't waste your time and money.,horrible - do not waste your time and money.,0,0.012412171567290091,0,0.4875878284327099
+Yelp,242,Now this dish was quite flavourful.,now this dish was quite flavourful.,1,0.5184077963135203,1,0.018407796313520297
+Yelp,253,The Greek dressing was very creamy and flavorful.,the greek dressing was very creamy and flavorful.,1,0.7281433701830726,1,0.22814337018307262
+Yelp,263,The restaurant atmosphere was exquisite.,the restaurant atmosphere was exquisite.,1,0.5013175094934752,1,0.0013175094934751996
+Yelp,277,I liked the patio and the service was outstanding.,i liked the patio and the service was outstanding.,1,0.934116572952077,1,0.43411657295207695
+Yelp,283,I waited and waited.,i waited and waited.,0,0.11848218685475312,0,0.3815178131452469
+Yelp,287,Things that went wrong: - They burned the saganaki.,things that went wrong: - they burned the saganaki.,0,0.2259196709479844,0,0.2740803290520156
+Yelp,293,"The staff is great, the food is delish, and they have an incredible beer selection.","the staff is great, the food is delish, and they have an incredible beer selection.",1,0.9776488675427764,1,0.47764886754277636
+Yelp,305,Good Service-check!,good service-check!,1,0.9497042846555261,1,0.44970428465552614
+Yelp,309,"In the summer, you can dine in a charming outdoor patio - so very delightful.","in the summer, you can dine in a charming outdoor patio - so very delightful.",1,0.8356223099583433,1,0.3356223099583433
+Yelp,311,Fantastic food!,fantastic food!,1,0.9232142162130601,1,0.4232142162130601
+Yelp,318,"Back to good BBQ, lighter fare, reasonable pricing and tell the public they are back to the old ways.","back to good bbq, lighter fare, reasonable pricing and tell the public they are back to the old ways.",1,0.7330327439129581,1,0.23303274391295814
+Yelp,323,Service was exceptional and food was a good as all the reviews.,service was exceptional and food was a good as all the reviews.,1,0.9400849362218828,1,0.4400849362218828
+Yelp,324,"A couple of months later, I returned and had an amazing meal.","a couple of months later, i returned and had an amazing meal.",1,0.6296443073225311,1,0.12964430732253107
+Yelp,329,"I go to far too many places and I've never seen any restaurant that serves a 1 egg breakfast, especially for $4.00.","i go to far too many places and i've never seen any restaurant that serves a 1 egg breakfast, especially for $4.00.",0,0.6188398131709891,1,0.11883981317098913
+Yelp,334,Everything was gross.,everything was gross.,0,0.6839999448544244,1,0.1839999448544244
+Yelp,344,It's worth driving up from Tucson!,it's worth driving up from tucson!,1,0.5178951344560675,1,0.017895134456067496
+Yelp,348,"Classy/warm atmosphere, fun and fresh appetizers, succulent steaks (Baseball steak!!!!!","classy/warm atmosphere, fun and fresh appetizers, succulent steaks (baseball steak!!!!!",1,0.9375679113906753,1,0.4375679113906753
+Yelp,356,"On the good side, the staff was genuinely pleasant and enthusiastic - a real treat.","on the good side, the staff was genuinely pleasant and enthusiastic - a real treat.",1,0.9121359460125841,1,0.4121359460125841
+Yelp,357,"Sadly, Gordon Ramsey's Steak is a place we shall sharply avoid during our next trip to Vegas.","sadly, gordon ramsey's steak is a place we shall sharply avoid during our next trip to vegas.",0,0.6611201521449,1,0.16112015214490005
+Yelp,361,The buffet is small and all the food they offered was BLAND.,the buffet is small and all the food they offered was bland.,0,0.40416166370082635,0,0.09583833629917365
+Yelp,363,Pretty cool I would say.,pretty cool i would say.,1,0.9286915398602881,1,0.4286915398602881
+Yelp,370,He deserves 5 stars.,he deserves 5 stars.,1,0.680322657598005,1,0.18032265759800503
+Yelp,373,"The dining space is tiny, but elegantly decorated and comfortable.","the dining space is tiny, but elegantly decorated and comfortable.",1,0.8868889427361885,1,0.38688894273618846
+Yelp,374,"They will customize your order any way you'd like, my usual is Eggplant with Green Bean stir fry, love it!","they will customize your order any way you'd like, my usual is eggplant with green bean stir fry, love it!",1,0.9516468122754269,1,0.4516468122754269
+Yelp,390,Def coming back to bowl next time,def coming back to bowl next time,1,0.31748705240180364,0,0.18251294759819636
+Yelp,392,I will continue to come here on ladies night andddd date night ... highly recommend this place to anyone who is in the area (;,i will continue to come here on ladies night andddd date night ... highly recommend this place to anyone who is in the area (;,1,0.7608751217456147,1,0.26087512174561467
+Yelp,397,I'm probably one of the few people to ever go to Ians and not like it.,i'm probably one of the few people to ever go to ians and not like it.,0,0.4640293793978473,0,0.035970620602152725
+Yelp,401,This one is simply a disappointment.,this one is simply a disappointment.,0,0.48179252800858147,0,0.018207471991418533
+Yelp,405,Today was my first taste of a Buldogis Gourmet Hot Dog and I have to tell you it was more than I ever thought possible.,today was my first taste of a buldogis gourmet hot dog and i have to tell you it was more than i ever thought possible.,1,0.3574316845123541,0,0.14256831548764592
+Yelp,423,"Furthermore, you can't even find hours of operation on the website!","furthermore, you can not even find hours of operation on the website!",0,0.08052677898187169,0,0.41947322101812834
+Yelp,424,We've tried to like this place but after 10+ times I think we're done with them.,we've tried to like this place but after 10+ times i think we're done with them.,0,0.6576675338066895,1,0.15766753380668952
+Yelp,430,These are the nicest restaurant owners I've ever come across.,these are the nicest restaurant owners i've ever come across.,1,0.37831016364432374,0,0.12168983635567626
+Yelp,431,I never come again.,i never come again.,0,0.18591844146092665,0,0.3140815585390734
+Yelp,444,Nothing special.,nothing special.,0,0.22566852784067015,0,0.27433147215932985
+Yelp,450,My ribeye steak was cooked perfectly and had great mesquite flavor.,my ribeye steak was cooked perfectly and had great mesquite flavor.,1,0.9780781439199685,1,0.4780781439199685
+Yelp,458,Nargile - I think you are great.,nargile - i think you are great.,1,0.965161046069063,1,0.46516104606906294
+Yelp,469,"Love the margaritas, too!","love the margaritas, too!",1,0.9165122727392955,1,0.4165122727392955
+Yelp,470,This was my first and only Vegas buffet and it did not disappoint.,this was my first and only vegas buffet and it did not disappoint.,1,0.4182263632893019,0,0.0817736367106981
+Yelp,476,"Third, the cheese on my friend's burger was cold.","third, the cheese on my friend's burger was cold.",0,0.26716948372949,0,0.23283051627051
+Yelp,486,"This isn't a small family restaurant, this is a fine dining establishment.","this is not a small family restaurant, this is a fine dining establishment.",1,0.6708760313592845,1,0.17087603135928453
+Yelp,488,I dont think I will be back for a very long time.,i dont think i will be back for a very long time.,0,0.5838054385837966,1,0.08380543858379663
+Yelp,489,"It was attached to a gas station, and that is rarely a good sign.","it was attached to a gas station, and that is rarely a good sign.",0,0.950242860193445,1,0.45024286019344495
+Yelp,505,The waitress and manager are so friendly.,the waitress and manager are so friendly.,1,0.8399334284799108,1,0.3399334284799108
+Yelp,507,Overall I wasn't very impressed with Noca.,overall i was not very impressed with noca.,0,0.33211938676871927,0,0.16788061323128073
+Yelp,508,My gyro was basically lettuce only.,my gyro was basically lettuce only.,0,0.06099873309193859,0,0.4390012669080614
+Yelp,516,The food is very good for your typical bar food.,the food is very good for your typical bar food.,1,0.7588030132502447,1,0.2588030132502447
+Yelp,519,"Anyway, I do not think i will go back there.","anyway, i do not think i will go back there.",0,0.07263943405875678,0,0.4273605659412432
+Yelp,522,If you haven't gone here GO NOW!,if you have not gone here go now!,1,0.1398782139235838,0,0.3601217860764162
+Yelp,531,Everything was good and tasty!,everything was good and tasty!,1,0.9896646328654121,1,0.48966463286541206
+Yelp,533,"The best place in Vegas for breakfast (just check out a Sat, or Sun.","the best place in vegas for breakfast (just check out a sat, or sun.",1,0.977013513492437,1,0.47701351349243704
+Yelp,542,We waited for thirty minutes to be seated (although there were 8 vacant tables and we were the only folks waiting).,we waited for thirty minutes to be seated (although there were 8 vacant tables and we were the only folks waiting).,0,0.04462267310912082,0,0.4553773268908792
+Yelp,545,"No, I'm going to eat the potato that I found some strangers hair in it.","no, i'm going to eat the potato that i found some strangers hair in it.",0,0.2806717971066578,0,0.2193282028933422
+Yelp,550,My boyfriend and I came here for the first time on a recent trip to Vegas and could not have been more pleased with the quality of food and service.,my boyfriend and i came here for the first time on a recent trip to vegas and could not have been more pleased with the quality of food and service.,1,0.5037545037712347,1,0.003754503771234652
+Yelp,554,I guess maybe we went on an off night but it was disgraceful.,i guess maybe we went on an off night but it was disgraceful.,0,0.1276046459802735,0,0.3723953540197265
+Yelp,557,AVOID THIS ESTABLISHMENT!,avoid this establishment!,0,0.0369905986934692,0,0.4630094013065308
+Yelp,562,After two I felt disgusting.,after two i felt disgusting.,0,0.07983711829775887,0,0.42016288170224114
+Yelp,566,I will never go back to this place and will never ever recommended this place to anyone!,i will never go back to this place and will never ever recommended this place to anyone!,0,0.45498647197065034,0,0.04501352802934966
+Yelp,576,"The pizza tasted old, super chewy in not a good way.","the pizza tasted old, super chewy in not a good way.",0,0.04478588745711863,0,0.45521411254288136
+Yelp,580,"As for the service: I'm a fan, because it's quick and you're being served by some nice folks.","as for the service: i'm a fan, because it's quick and you're being served by some nice folks.",1,0.8999250642483232,1,0.3999250642483232
+Yelp,583,"If you look for authentic Thai food, go else where.","if you look for authentic thai food, go else where.",0,0.583801253917108,1,0.08380125391710802
+Yelp,584,Their steaks are 100% recommended!,their steaks are 100% recommended!,1,0.772199943298225,1,0.27219994329822494
+Yelp,590,The kids play area is NASTY!,the kids play area is nasty!,0,0.5248043454509207,1,0.024804345450920695
+Yelp,591,Great place fo take out or eat in.,great place fo take out or eat in.,1,0.9153536547409687,1,0.41535365474096875
+Yelp,598,It'll be a regular stop on my trips to Phoenix!,it'll be a regular stop on my trips to phoenix!,1,0.38120460955907975,0,0.11879539044092025
+Yelp,600,Not good for the money.,not good for the money.,0,0.04614008460923765,0,0.45385991539076237
+Yelp,609,We made the drive all the way from North Scottsdale... and I was not one bit disappointed!,we made the drive all the way from north scottsdale... and i was not one bit disappointed!,1,0.025495406889099573,0,0.47450459311090043
+Yelp,613,"The chicken I got was definitely reheated and was only ok, the wedges were cold and soggy.","the chicken i got was definitely reheated and was only ok, the wedges were cold and soggy.",0,0.10761135998947942,0,0.3923886400105206
+Yelp,614,"Sorry, I will not be getting food from here anytime soon :(","sorry, i will not be getting food from here anytime soon :(",0,0.09017727017076291,0,0.40982272982923706
+Yelp,627,Best of luck to the rude and non-customer service focused new management.,best of luck to the rude and non-customer service focused new management.,0,0.5398078303352744,1,0.03980783033527435
+Yelp,631,Four stars for the food & the guy in the blue shirt for his great vibe & still letting us in to eat !,four stars for the food & the guy in the blue shirt for his great vibe & still letting us in to eat !,1,0.6899561417151571,1,0.18995614171515707
+Yelp,632,The roast beef sandwich tasted really good!,the roast beef sandwich tasted really good!,1,0.8872872356018526,1,0.38728723560185263
+Yelp,634,High-quality chicken on the chicken Caesar salad.,high-quality chicken on the chicken caesar salad.,1,0.17995306621871116,0,0.32004693378128884
+Yelp,638,"I was proven dead wrong by this sushi bar, not only because the quality is great, but the service is fast and the food, impeccable.","i was proven dead wrong by this sushi bar, not only because the quality is great, but the service is fast and the food, impeccable.",1,0.37245638174482015,0,0.12754361825517985
+Yelp,639,"After waiting an hour and being seated, I was not in the greatest of moods.","after waiting an hour and being seated, i was not in the greatest of moods.",0,0.07509113999416497,0,0.42490886000583505
+Yelp,643,"Our waiter was very attentive, friendly, and informative.","our waiter was very attentive, friendly, and informative.",1,0.824153697207807,1,0.32415369720780696
+Yelp,651,Very Very Disappointed ordered the $35 Big Bay Plater.,very very disappointed ordered the $35 big bay plater.,0,0.06459697873014508,0,0.4354030212698549
+Yelp,654,"Not much flavor to them, and very poorly constructed.","not much flavor to them, and very poorly constructed.",0,0.021070995761526577,0,0.4789290042384734
+Yelp,662,"Very convenient, since we were staying at the MGM!","very convenient, since we were staying at the mgm!",1,0.3527537412471752,0,0.14724625875282482
+Yelp,666,The sweet potato tots were good but the onion rings were perfection or as close as I have had.,the sweet potato tots were good but the onion rings were perfection or as close as i have had.,1,0.7002673309288101,1,0.2002673309288101
+Yelp,667,The staff was very attentive.,the staff was very attentive.,1,0.7170719518974955,1,0.2170719518974955
+Yelp,670,Google mediocre and I imagine Smashburger will pop up.,google mediocre and i imagine smashburger will pop up.,0,0.22026855376901106,0,0.27973144623098894
+Yelp,674,What a great double cheeseburger!,what a great double cheeseburger!,1,0.9427484206711069,1,0.44274842067110687
+Yelp,676,A fantastic neighborhood gem !!!,a fantastic neighborhood gem !!!,1,0.9482363861318159,1,0.44823638613181593
+Yelp,704,Our server was very nice and attentive as were the other serving staff.,our server was very nice and attentive as were the other serving staff.,1,0.8630340230300583,1,0.3630340230300583
+Yelp,708,Would not recommend to others.,would not recommend to others.,0,0.02165801051745393,0,0.4783419894825461
+Yelp,711,"That said, our mouths and bellies were still quite pleased.","that said, our mouths and bellies were still quite pleased.",1,0.7487505033675826,1,0.24875050336758264
+Yelp,713,2 Thumbs Up!!,2 thumbs up!!,1,0.833680624648834,1,0.33368062464883397
+Yelp,719,"After one bite, I was hooked.","after one bite, i was hooked.",1,0.08803146764307826,0,0.41196853235692177
+Yelp,720,We ordered some old classics and some new dishes after going there a few times and were sorely disappointed with everything.,we ordered some old classics and some new dishes after going there a few times and were sorely disappointed with everything.,0,0.12514809857989465,0,0.3748519014201054
+Yelp,722,The chicken was deliciously seasoned and had the perfect fry on the outside and moist chicken on the inside.,the chicken was deliciously seasoned and had the perfect fry on the outside and moist chicken on the inside.,1,0.8559407832350323,1,0.3559407832350323
+Yelp,731,"The food was barely lukewarm, so it must have been sitting waiting for the server to bring it out to us.","the food was barely lukewarm, so it must have been sitting waiting for the server to bring it out to us.",0,0.4089950385392923,0,0.09100496146070769
+Yelp,732,Ryan's Bar is definitely one Edinburgh establishment I won't be revisiting.,ryan's bar is definitely one edinburgh establishment i will not be revisiting.,0,0.43593823553405686,0,0.06406176446594314
+Yelp,740,Never had anything to complain about here.,never had anything to complain about here.,1,0.2932548021288377,0,0.2067451978711623
+Yelp,741,The restaurant is very clean and has a family restaurant feel to it.,the restaurant is very clean and has a family restaurant feel to it.,1,0.9050193514220738,1,0.4050193514220738
+Yelp,742,It was way over fried.,it was way over fried.,0,0.0728186188033411,0,0.4271813811966589
+Yelp,744,"When I opened the sandwich, I was impressed, but not in a good way.","when i opened the sandwich, i was impressed, but not in a good way.",0,0.3674581602697654,0,0.1325418397302346
+Yelp,751,"I got to enjoy the seafood salad, with a fabulous vinegrette.","i got to enjoy the seafood salad, with a fabulous vinegrette.",1,0.6633371829359083,1,0.16333718293590826
+Yelp,752,"The wontons were thin, not thick and chewy, almost melt in your mouth.","the wontons were thin, not thick and chewy, almost melt in your mouth.",1,0.4842163334117021,0,0.015783666588297884
+Yelp,759,The jalapeno bacon is soooo good.,the jalapeno bacon is soooo good.,1,0.9820556974898198,1,0.4820556974898198
+Yelp,760,The service was poor and thats being nice.,the service was poor and thats being nice.,0,0.3537446074211068,0,0.1462553925788932
+Yelp,772,Great time - family dinner on a Sunday night.,great time - family dinner on a sunday night.,1,0.9616652452247813,1,0.46166524522478125
+Yelp,778,So in a nutshell: 1) The restaraunt smells like a combination of a dirty fish market and a sewer.,so in a nutshell: 1) the restaraunt smells like a combination of a dirty fish market and a sewer.,0,0.38126271344310775,0,0.11873728655689225
+Yelp,787,We will not be coming back.,we will not be coming back.,0,0.05280519204403185,0,0.44719480795596817
+Yelp,793,Paying $7.85 for a hot dog and fries that looks like it came out of a kid's meal at the Wienerschnitzel is not my idea of a good meal.,paying $7.85 for a hot dog and fries that looks like it came out of a kid's meal at the wienerschnitzel is not my idea of a good meal.,0,0.21538998592877368,0,0.2846100140712263
+Yelp,802,And service was super friendly.,and service was super friendly.,1,0.7885764109289215,1,0.2885764109289215
+Yelp,804,This place was such a nice surprise!,this place was such a nice surprise!,1,0.7841266014773978,1,0.28412660147739777
+Yelp,810,"The first time I ever came here I had an amazing experience, I still tell people how awesome the duck was.","the first time i ever came here i had an amazing experience, i still tell people how awesome the duck was.",1,0.8631694419836785,1,0.3631694419836785
+Yelp,818,The seasonal fruit was fresh white peach puree.,the seasonal fruit was fresh white peach puree.,1,0.8339230627163571,1,0.3339230627163571
+Yelp,819,It kept getting worse and worse so now I'm officially done.,it kept getting worse and worse so now i'm officially done.,0,0.3219151862231332,0,0.1780848137768668
+Yelp,824,The crêpe was delicate and thin and moist.,the crêpe was delicate and thin and moist.,1,0.7650213285752419,1,0.26502132857524185
+Yelp,826,Won't ever go here again.,will not ever go here again.,0,0.14378288251080068,0,0.3562171174891993
+Yelp,833,No one at the table thought the food was above average or worth the wait that we had for it.,no one at the table thought the food was above average or worth the wait that we had for it.,0,0.318679595238633,0,0.18132040476136702
+Yelp,834,"Best service and food ever, Maria our server was so good and friendly she made our day.","best service and food ever, maria our server was so good and friendly she made our day.",1,0.991283203546023,1,0.49128320354602295
+Yelp,835,They were excellent.,they were excellent.,1,0.8744872310714018,1,0.3744872310714018
+Yelp,841,"for 40 bucks a head, i really expect better food.","for 40 bucks a head, i really expect better food.",0,0.6255754319070318,1,0.1255754319070318
+Yelp,849,"To my disbelief, each dish qualified as the worst version of these foods I have ever tasted.","to my disbelief, each dish qualified as the worst version of these foods i have ever tasted.",0,0.08358689610373829,0,0.41641310389626174
+Yelp,856,My fella got the huevos rancheros and they didn't look too appealing.,my fella got the huevos rancheros and they did not look too appealing.,0,0.0330455891386717,0,0.4669544108613283
+Yelp,857,"Went in for happy hour, great list of wines.","went in for happy hour, great list of wines.",1,0.9590591522831002,1,0.45905915228310024
+Yelp,862,Talk about great customer service of course we will be back.,talk about great customer service of course we will be back.,1,0.6140128670317264,1,0.11401286703172642
+Yelp,870,The feel of the dining room was more college cooking course than high class dining and the service was slow at best.,the feel of the dining room was more college cooking course than high class dining and the service was slow at best.,0,0.2534817253459649,0,0.24651827465403509
+Yelp,886,I had about two bites and refused to eat anymore.,i had about two bites and refused to eat anymore.,0,0.589640278862191,1,0.08964027886219095
+Yelp,890,"No allergy warnings on the menu, and the waitress had absolutely no clue as to which meals did or did not contain peanuts.","no allergy warnings on the menu, and the waitress had absolutely no clue as to which meals did or did not contain peanuts.",0,0.09836657802534927,0,0.40163342197465074
+Yelp,893,Pricing is a bit of a concern at Mellow Mushroom.,pricing is a bit of a concern at mellow mushroom.,0,0.048996238726935426,0,0.4510037612730646
+Yelp,896,I want to first say our server was great and we had perfect service.,i want to first say our server was great and we had perfect service.,1,0.9733419664402534,1,0.4733419664402534
+Yelp,904,"And the drinks are WEAK, people!","and the drinks are weak, people!",0,0.6339814140346794,1,0.13398141403467945
+Yelp,921,"Needless to say, I won't be going back anytime soon.","needless to say, i will not be going back anytime soon.",0,0.10169658547712009,0,0.39830341452287993
+Yelp,926,"I could barely stomach the meal, but didn't complain because it was a business lunch.","i could barely stomach the meal, but did not complain because it was a business lunch.",0,0.018181110586955207,0,0.4818188894130448
+Yelp,930,Disappointing experience.,disappointing experience.,0,0.08108124591774057,0,0.4189187540822594
+Yelp,939,"The meat was pretty dry, I had the sliced brisket and pulled pork.","the meat was pretty dry, i had the sliced brisket and pulled pork.",0,0.7506412716670208,1,0.25064127166702077
+Yelp,955,"The fries were not hot, and neither was my burger.","the fries were not hot, and neither was my burger.",0,0.15616714850730415,0,0.3438328514926958
+Yelp,959,My husband said she was very rude... did not even apologize for the bad food or anything.,my husband said she was very rude... did not even apologize for the bad food or anything.,0,0.0184493812950851,0,0.4815506187049149
+Yelp,963,She was quite disappointed although some blame needs to be placed at her door.,she was quite disappointed although some blame needs to be placed at her door.,0,0.08033863616151585,0,0.4196613638384842
+Yelp,969,We've have gotten a much better service from the pizza place next door than the services we received from this restaurant.,we've have gotten a much better service from the pizza place next door than the services we received from this restaurant.,0,0.6054526841767881,1,0.1054526841767881
+Yelp,974,The food wasn't good.,the food was not good.,0,0.12806337311948587,0,0.3719366268805141
+Yelp,979,I vomited in the bathroom mid lunch.,i vomited in the bathroom mid lunch.,0,0.3747373305735266,0,0.1252626694264734
+Yelp,983,Food was below average.,food was below average.,0,0.05647149796893043,0,0.4435285020310696
+Yelp,985,"All in all, Ha Long Bay was a bit of a flop.","all in all, ha long bay was a bit of a flop.",0,0.2987149503081919,0,0.2012850496918081
+Yelp,986,The problem I have is that they charge $11.99 for a sandwich that is no bigger than a Subway sub (which offers better and more amount of vegetables).,the problem i have is that they charge $11.99 for a sandwich that is no bigger than a subway sub (which offers better and more amount of vegetables).,0,0.5676851288940333,1,0.06768512889403333
+Yelp,987,Shrimp- When I unwrapped it (I live only 1/2 a mile from Brushfire) it was literally ice cold.,shrimp- when i unwrapped it (i live only 1/2 a mile from brushfire) it was literally ice cold.,0,0.09771296809297052,0,0.40228703190702947
+Yelp,990,I would avoid this place if you are staying in the Mirage.,i would avoid this place if you are staying in the mirage.,0,0.10499355240628094,0,0.39500644759371906
+Yelp,1000,"Then, as if I hadn't wasted enough of my life there, they poured salt in the wound by drawing out the time it took to bring the check.","then, as if i had not wasted enough of my life there, they poured salt in the wound by drawing out the time it took to bring the check.",0,0.08852366753216752,0,0.4114763324678325

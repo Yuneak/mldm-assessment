@@ -1,0 +1,12 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.ipynb text eol=lf
+
+# Preserve original dataset bytes and their recorded SHA-256 fingerprints.
+data/** -text
+
+*.png binary
+*.pdf binary
+*.zip binary

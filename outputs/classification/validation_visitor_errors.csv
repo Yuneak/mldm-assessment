@@ -1,0 +1,4 @@
+visitor_type,sessions,purchases,recall,false_positive_rate
+New_Visitor,337,85,0.7058823529411765,0.3611111111111111
+Other,21,5,0.8,0.125
+Returning_Visitor,2108,292,0.4349315068493151,0.11949339207048458

@@ -1,0 +1,28 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
+
+# Local credentials and machine-specific settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Failed execution snapshots and temporary report-rendering files
+*.failed.ipynb
+report/qa/
+report/assets/*.html
+report/assets/*.json
+report/native_payload.json
+report/*_request.json
+report/*_requests.json
+report/requests_only.json
+report/images_only.json
+report/report_plain_text.txt
