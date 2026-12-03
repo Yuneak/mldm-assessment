@@ -6,7 +6,7 @@ Dataset citation: Sakar, C., & Kastro, Y. (2018). Online Shoppers Purchasing Int
 
 License listed by UCI: Creative Commons Attribution 4.0 International.
 
-The original UCI ZIP and extracted CSV are kept here. The CSV contains 12,330 sessions and 18 columns. Original source values have not been edited. The notebook collects these files automatically and validates the CSV before analysis. A first download requires internet access; later runs can reuse the CSV or restore it from the ZIP.
+The original UCI ZIP and extracted CSV are kept here. The CSV contains 12,330 sessions and 18 columns. Original source values have not been edited. The notebook downloads the public UCI ZIP first, reads the CSV in memory, and verifies its SHA-256 hash. If the download or verification fails, it checks and uses the local CSV. The ZIP kept here is a source archive.
 
 The main analysis excludes PageValues because the availability of its transaction-related measurement at prediction time is uncertain. A separate validation-only experiment examines its influence. The remaining session summaries are analysed retrospectively, without a claim of real-time readiness.
 
